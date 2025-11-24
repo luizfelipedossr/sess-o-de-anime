@@ -1,0 +1,1577 @@
+[
+    {
+        "Nome": "Anohana: The Flower We Saw That Day",
+        "descricao": "Um grupo de amigos de infância se separa após a morte de uma de suas amigas, Menma. Anos depois, o fantasma de Menma aparece para Jinta, o antigo líder do grupo, pedindo que ele realize seu último desejo. Para isso, Jinta deve reunir seus amigos distantes.",
+        "ano": 2011,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GR19X2G26/anohana-the-flower-we-saw-that-day?utm_campaign=media_actions&utm_medium=deep_link&utm_source=google", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.2",
+        "genero": ["Drama", "Romance"],
+        "classificacao": "12",
+        "popularidade": 8.5,
+        "autor": "Super Peace Busters (coletivo)",
+        "personagens": [
+            {"nome": "Jinta 'Jintan' Yadomi", "descricao": "O protagonista recluso que é o único que consegue ver e interagir com o fantasma de Menma."},
+            {"nome": "Meiko 'Menma' Honma", "descricao": "A amiga falecida cujo espírito retorna para realizar um desejo esquecido."},
+            {"nome": "Naruko 'Anaru' Anjo", "descricao": "Amiga de infância que mantém sentimentos por Jinta e se sente culpada pela morte de Menma."}
+        ],
+        "arcos": [
+            {
+                "arco": "Super Peace Busters",
+                "resumo": "Anos após a morte de Menma, seu fantasma aparece para Jinta. Para que ela possa descansar em paz, Jinta precisa reunir seus amigos de infância, que se distanciaram, e realizar o último desejo de Menma, forçando todos a confrontarem seus sentimentos de culpa e dor."
+            }
+        ]
+    },
+    {
+        "Nome": "Attack on Titan",
+        "descricao": "Em um mundo onde a humanidade vive cercada por muralhas para se proteger de gigantes humanoides devoradores de homens conhecidos como Titãs, a história segue Eren Yeager, que jura exterminar todos os Titãs após um deles destruir sua cidade natal e causar a morte de sua mãe.",
+        "ano": 2013,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GR751KNZY/attack-on-titan", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/80001305", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "9.1",
+        "genero": ["Ação", "Fantasia", "Drama"],
+        "classificacao": "16",
+        "popularidade": 9.8,
+        "autor": "Hajime Isayama",
+        "personagens": [
+            {"nome": "Eren Yeager", "descricao": "Protagonista que busca a liberdade e a vingança contra os Titãs, carregando um poder misterioso."},
+            {"nome": "Mikasa Ackerman", "descricao": "Amiga de infância de Eren e uma das soldados mais habilidosas da humanidade, com um instinto protetor feroz."},
+            {"nome": "Armin Arlert", "descricao": "Amigo de infância de Eren, um estrategista brilhante cuja inteligência é crucial para a sobrevivência da humanidade."},
+            {"nome": "Levi Ackerman", "descricao": "Capitão do Esquadrão de Operações Especiais, conhecido como o 'soldado mais forte da humanidade'."},
+            {"nome": "Reiner Braun", "descricao": "Um soldado da Tropa de Exploração com um passado complexo e segredos sombrios que mudam o rumo da história."},
+            {"nome": "Zeke Yeager", "descricao": "O Titã Bestial, um antagonista inteligente e irmão de Eren, com seus próprios planos para o mundo."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Queda de Shiganshina",
+                "resumo": "A humanidade enfrenta o terror quando os Titãs Colossal e Blindado rompem a Muralha Maria. Eren, Mikasa e Armin se juntam à Tropa de Exploração para lutar e descobrem o misterioso poder de Eren."
+            },
+            {
+                "arco": "Guerra de Paradis",
+                "resumo": "A verdade sobre os Titãs, a história do mundo e a nação de Marley é revelada. A linha entre herói e vilão se desfaz quando Eren inicia um plano cataclísmico para proteger sua ilha, levando a uma guerra total."
+            }
+        ]
+    },    
+    {
+        "Nome": "Berserk (1997)",
+        "descricao": "Em um mundo de fantasia sombria medieval, a história foca em Guts, um mercenário solitário, e Griffith, o líder do 'Bando do Falcão'. A série explora a relação complexa entre os dois e a ascensão e queda trágica do bando.",
+        "ano": 1997,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/80991499", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.7",
+        "genero": ["Ação", "Aventura", "Fantasia"],
+        "classificacao": "18",
+        "popularidade": 9.2,
+        "autor": "Kentaro Miura",
+        "personagens": [
+            {"nome": "Guts", "descricao": "O 'Espadachim Negro', um guerreiro formidável marcado por um passado traumático."},
+            {"nome": "Griffith", "descricao": "O líder ambicioso e carismático do Bando do Falcão, cujo sonho o leva a um caminho de escuridão."},
+            {"nome": "Casca", "descricao": "A única mulher no comando do Bando do Falcão, uma guerreira habilidosa e leal a Griffith."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Era de Ouro",
+                "resumo": "A história narra a ascensão do Bando do Falcão, liderado pelo carismático Griffith. Guts, um mercenário formidável, junta-se ao grupo e forma uma relação complexa com Griffith e Casca. O arco explora a glória, a amizade e a traição que culmina no evento cataclísmico conhecido como 'O Eclipse'."
+            }
+        ]
+    },
+    {
+        "Nome": "Black Clover",
+        "descricao": "Em um mundo onde a magia é tudo, Asta é um jovem que nasceu sem nenhum poder mágico. Determinado a superar seus limites, ele sonha em se tornar o Rei Mago. Sua vida muda quando ele recebe um misterioso grimório de cinco folhas que lhe concede o poder da 'anti-magia'.",
+        "ano": 2017,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GRXJ804VR/black-clover", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81052151", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.3",
+        "genero": ["Ação", "Aventura", "Fantasia", "Comédia"],
+        "classificacao": "12",
+        "popularidade": 8.8,
+        "autor": "Yūki Tabata",
+        "personagens": [
+            {"nome": "Asta", "descricao": "O protagonista energético e sem magia que compensa sua deficiência com um treinamento físico intenso e o poder da anti-magia."},
+            {"nome": "Yuno", "descricao": "Rival e amigo de infância de Asta, um prodígio abençoado com um imenso poder mágico e o grimório de quatro folhas."},
+            {"nome": "Noelle Silva", "descricao": "Membro da realeza que inicialmente não consegue controlar sua magia, mas se torna uma poderosa maga de água."},
+            {"nome": "Yami Sukehiro", "descricao": "O capitão dos Touros Negros, um guerreiro durão que usa magia das trevas e serve como mentor para Asta."}
+        ],
+        "arcos": [
+            {
+                "arco": "Entrada nos Cavaleiros Mágicos",
+                "resumo": "Asta, um garoto sem magia, recebe um grimório de anti-magia e se junta ao esquadrão dos Touros Negros. Ao lado de Yuno, seu rival, ele começa sua jornada para se tornar o Rei Mago, enfrentando masmorras e a invasão da capital pelo Olho do Sol da Meia-Noite."
+            }
+        ]
+    },
+    {
+        "Nome": "Bleach",
+        "descricao": "Bleach é um anime e mangá que segue a história de Ichigo Kurosaki, um adolescente que ganha poderes de um Shinigami (Deus da Morte) e passa a defender o mundo humano de espíritos malignos chamados Hollows.",
+        "ano": 2004,
+        "plataformas": [
+            {
+                "nome": "Disney+", "url": "https://www.disneyplus.com/pt-br/series/bleach/6g48QKlgQdWK", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/1200px-Disney%2B_logo.svg.png"
+            }
+        ],
+        "imdb": "8.2",
+        "genero": ["Ação", "Aventura", "Fantasia"],
+        "classificacao": "12",
+        "popularidade": 9.0,
+        "autor": "Tite Kubo",
+        "personagens": [
+            {"nome": "Ichigo Kurosaki", "descricao": "Protagonista que se torna um Shinigami substituto e desenvolve seus poderes para proteger seus amigos."},
+            {"nome": "Rukia Kuchiki", "descricao": "Shinigami que transfere seus poderes para Ichigo e o introduz ao mundo espiritual."},
+            {"nome": "Uryu Ishida", "descricao": "Um Quincy, inicialmente rival de Ichigo, mas que se torna um de seus aliados mais leais e poderosos."},
+            {"nome": "Orihime Inoue", "descricao": "Amiga de Ichigo com poderes de cura e defesa únicos, motivada a proteger seus amigos."},
+            {"nome": "Yasutora Sado (Chad)", "descricao": "Amigo de infância de Ichigo, um humano com força sobre-humana que desenvolve poderes espirituais."},
+            {"nome": "Renji Abarai", "descricao": "Tenente da 6ª Divisão, amigo de infância de Rukia e um forte rival e aliado de Ichigo."},
+            {"nome": "Byakuya Kuchiki", "descricao": "Capitão da 6ª Divisão e irmão adotivo de Rukia, inicialmente um antagonista que segue rigidamente as regras."},
+            {"nome": "Toshiro Hitsugaya", "descricao": "O jovem e prodígio Capitão da 10ª Divisão, um dos Shinigamis mais populares e poderosos."},
+            {"nome": "Sosuke Aizen", "descricao": "Capitão Shinigami que se revela o grande vilão, com planos de trair a Soul Society."}
+        ],
+        "arcos": [
+            {
+                "arco": "Substituto de Shinigami",
+                "resumo": "Ichigo Kurosaki, um adolescente que pode ver fantasmas, recebe os poderes de uma Shinigami (Ceifeira de Almas), Rukia Kuchiki. Ele assume o dever de proteger sua cidade de espíritos malignos chamados Hollows."
+            },
+            {
+                "arco": "Invasão da Soul Society",
+                "resumo": "Para salvar Rukia de uma execução, Ichigo e seus amigos invadem a Soul Society, o mundo dos Shinigamis. Eles enfrentam os poderosos Capitães do Gotei 13, descobrindo uma conspiração liderada por Sōsuke Aizen."
+            },
+            {
+                "arco": "Guerra Sangrenta dos Mil Anos",
+                "resumo": "O Wandenreich, um império de Quincies, declara guerra à Soul Society. Ichigo, descobrindo a verdade sobre sua herança, deve alcançar um novo nível de poder para enfrentar Yhwach, o rei dos Quincies, e salvar todos os mundos."
+            }
+        ]
+    },
+    {
+        "Nome": "Blue Box (Ao no Hako)",
+        "descricao": "A história segue Taiki Inomata, um estudante membro do time de badminton masculino, que se apaixona por Chinatsu Kano, uma estrela do time de basquete feminino. Por uma reviravolta do destino, Chinatsu acaba morando na casa de Taiki, e os dois jovens atletas navegam entre o romance, a amizade e a busca por seus sonhos esportivos.",
+        "ano": 2024,
+        "plataformas": [],
+        "imdb": "N/A",
+        "genero": ["Romance", "Esportes"],
+        "classificacao": "L",
+        "popularidade": 7.0,
+        "autor": "Kouji Miura",
+        "personagens": [
+            {"nome": "Taiki Inomata", "descricao": "Protagonista e membro do time de badminton, determinado a chegar ao campeonato nacional."},
+            {"nome": "Chinatsu Kano", "descricao": "Senpai de Taiki e estrela do time de basquete, que inspira Taiki com sua dedicação."},
+            {"nome": "Hina Chono", "descricao": "Amiga de infância de Taiki e membro do time de ginástica rítmica, que nutre sentimentos por ele."}
+        ],
+        "arcos": [
+            {
+                "arco": "Início da Convivência",
+                "resumo": "A história acompanha Taiki Inomata, do time de badminton, e sua paixão platônica por Chinatsu Kano, a estrela do basquete. Quando os pais de Chinatsu viajam, ela se muda para a casa de Taiki, dando início a uma convivência cheia de desafios, amizade e o desenvolvimento de um romance enquanto ambos buscam a glória no esporte."
+            }
+        ]
+    },
+    {
+        "Nome": "Chainsaw Man",
+        "descricao": "Denji, um jovem que vive na pobreza extrema, trabalha como caçador de demônios para a Yakuza para pagar a dívida de seu pai. Após ser traído e morto, ele faz um pacto com seu demônio de estimação, Pochita, e renasce como o 'Chainsaw Man', um híbrido de humano e demônio com motosserras no lugar dos braços e da cabeça.",
+        "ano": 2022,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GVDHX8QNW/chainsaw-man", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.5",
+        "genero": ["Ação", "Fantasia", "Comédia", "Terror"],
+        "classificacao": "18",
+        "popularidade": 9.3,
+        "autor": "Tatsuki Fujimoto",
+        "personagens": [
+            {"nome": "Denji", "descricao": "O protagonista com sonhos simples, que se torna uma arma poderosa para uma organização governamental de caçadores de demônios."},
+            {"nome": "Makima", "descricao": "Uma caçadora de demônios de alto escalão que recruta Denji, uma figura misteriosa e manipuladora."},
+            {"nome": "Aki Hayakawa", "descricao": "Um caçador de demônios sério que se torna o supervisor de Denji, motivado por vingança."},
+            {"nome": "Power", "descricao": "Uma 'Possuída' (demônio no corpo de um humano) com personalidade caótica e infantil, que se torna parceira de Denji."}
+        ],
+        "arcos": [
+            {
+                "arco": "Introdução à Segurança Pública",
+                "resumo": "Denji, agora o Chainsaw Man, é recrutado por Makima para a Segurança Pública. Ele forma uma equipe disfuncional com o vingativo Aki Hayakawa e a caótica Power. Juntos, eles caçam demônios e enfrentam o Demônio da Katana, em uma trama de vingança da Yakuza."
+            }
+        ]
+    },
+    {
+        "Nome": "Chi: Chikyuu no Undou ni Tsuite",
+        "descricao": "Ambientado na Europa do século XV, a história segue a jornada de indivíduos que arriscam suas vidas ao serem movidos pela beleza da teoria heliocêntrica de Copérnico, uma heresia que poderia custar-lhes a vida em uma época dominada pela Inquisição. É um drama intelectual sobre a busca pela verdade.",
+        "ano": 2024,
+        "plataformas": [],
+        "imdb": "N/A",
+        "genero": ["Drama"],
+        "classificacao": "14",
+        "popularidade": 7.2,
+        "autor": "Uoto",
+        "personagens": [
+            {"nome": "Rafal", "descricao": "Um jovem prodígio que se torna obcecado em provar a teoria heliocêntrica após a morte de seu mentor."},
+            {"nome": "Oksza", "descricao": "Um soldado e estudioso que se envolve na pesquisa proibida."},
+            {"nome": "Badeni", "descricao": "Um astrônomo que também investiga os movimentos da Terra em segredo."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Busca pela Verdade",
+                "resumo": "Na Europa do século XV, a história segue indivíduos que arriscam suas vidas ao serem cativados pela teoria heliocêntrica. Rafal, um jovem prodígio, e outros estudiosos desafiam a doutrina da Igreja e a Inquisição, em uma perigosa jornada intelectual em busca da verdade sobre o movimento da Terra."
+            }
+        ]
+    },
+    {
+        "Nome": "Clannad: After Story",
+        "descricao": "Continuando a história de Clannad, esta temporada segue a vida de Tomoya Okazaki e Nagisa Furukawa após o colégio, explorando os desafios do casamento, trabalho e paternidade. É uma história emocionante sobre família, perda e amor.",
+        "ano": 2008,
+        "plataformas": [
+            {
+                "nome": "HiDive", "url": "https://www.hidive.com/tv/clannad-after-story", "logo": "https://cdn.hidive.com/img/hidive-logomark-2023.png"
+            }
+        ],
+        "imdb": "8.6",
+        "genero": ["Romance", "Drama"],
+        "classificacao": "12",
+        "popularidade": 8.7,
+        "autor": "Key (Visual Novel)",
+        "personagens": [
+            {"nome": "Tomoya Okazaki", "descricao": "O protagonista que amadurece de um delinquente para um homem de família responsável."},
+            {"nome": "Nagisa Furukawa", "descricao": "A esposa de Tomoya, uma garota gentil, mas com saúde frágil."},
+            {"nome": "Ushio Okazaki", "descricao": "A filha de Tomoya e Nagisa, uma figura central na segunda metade da história."}
+        ],
+        "arcos": [
+            {
+                "arco": "After Story",
+                "resumo": "A história segue a vida de Tomoya e Nagisa após o colégio, explorando os desafios do casamento, trabalho e paternidade. O arco mergulha em temas de perda, família e redenção, focando na jornada emocional de Tomoya para se tornar um pai para sua filha, Ushio, após uma tragédia."
+            }
+        ]
+    },
+    {
+        "Nome": "Code Geass",
+        "descricao": "Em um futuro alternativo, o Japão foi conquistado pelo Império da Britannia. Lelouch, um príncipe exilado, recebe um poder misterioso chamado 'Geass', que lhe permite controlar qualquer pessoa. Ele assume a identidade mascarada de 'Zero' para liderar uma rebelião e destruir o império.",
+        "ano": 2006,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GY2P9ED0Y/code-geass", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/80065146", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.7",
+        "genero": ["Ação", "Ficção Científica", "Drama"],
+        "classificacao": "14",
+        "popularidade": 9.4,
+        "autor": "Sunrise (estúdio)",
+        "personagens": [
+            {"nome": "Lelouch vi Britannia (Zero)", "descricao": "Protagonista genial e carismático que usa seu poder e intelecto para liderar uma revolução contra seu próprio pai."},
+            {"nome": "Suzaku Kururugi", "descricao": "Amigo de infância de Lelouch e seu principal rival, que busca mudar o império por dentro, servindo como soldado de Britannia."},
+            {"nome": "C.C. (C2)", "descricao": "Uma mulher imortal que concede o Geass a Lelouch, tornando-se sua cúmplice e confidente."},
+            {"nome": "Kallen Stadtfeld (Kozuki)", "descricao": "Uma talentosa piloto de mecha e uma das combatentes mais leais da Ordem dos Cavaleiros Negros de Zero."}
+        ],
+        "arcos": [
+            {
+                "arco": "Ascensão de Zero",
+                "resumo": "Lelouch vi Britannia, um príncipe exilado, recebe o poder do Geass e assume a identidade mascarada de 'Zero'. Ele cria a Ordem dos Cavaleiros Negros para liderar uma rebelião contra o Império da Britannia, travando batalhas estratégicas e morais contra seu amigo de infância, Suzaku Kururugi."
+            }
+        ]
+    },
+    {
+        "Nome": "Cowboy Bebop",
+        "descricao": "A história segue um grupo de caçadores de recompensas (Cowboys) a bordo da nave Bebop em 2071. Cada membro tem um passado misterioso que eles tentam superar enquanto viajam pelo sistema solar.",
+        "ano": 1998, 
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GYXJ2J2V6/cowboy-bebop", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/80001305", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.9",
+        "genero": ["Ação", "Aventura", "Ficção Científica"],
+        "classificacao": "14",
+        "popularidade": 9.5,
+        "autor": "Hajime Yatate (pseudônimo do estúdio Sunrise)",
+        "personagens": [
+            {"nome": "Spike Spiegel", "descricao": "Um ex-membro de um sindicato do crime com habilidades em artes marciais e um passado que o assombra."},
+            {"nome": "Jet Black", "descricao": "O dono da nave Bebop, um ex-policial que atua como a figura paterna do grupo."},
+            {"nome": "Faye Valentine", "descricao": "Uma mulher com amnésia que acorda de um sono criogênico e acumula dívidas, vivendo de golpes."},
+            {"nome": "Edward (Ed)", "descricao": "Uma jovem hacker genial e excêntrica que se junta à tripulação."}
+        ],
+        "arcos": [
+            {
+                "arco": "As Sessões",
+                "resumo": "A história é contada em 'Sessões' episódicas, seguindo a tripulação da nave Bebop em suas caçadas por recompensas pelo sistema solar. Enquanto perseguem criminosos, os passados trágicos de Spike, Jet, Faye e Ed vêm à tona, culminando no confronto final de Spike com seu antigo sindicato."
+            }
+        ]
+    },
+    {
+        "Nome": "Cyberpunk: Edgerunners",
+        "descricao": "Em Night City, uma metrópole futurista obcecada por tecnologia e modificações corporais, um jovem de rua chamado David Martinez tenta sobreviver. Após uma tragédia pessoal, ele decide se tornar um 'edgerunner' (mercenário cyberpunk) para se manter vivo, instalando um implante cibernético de nível militar.",
+        "ano": 2022,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81054853", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.3",
+        "genero": ["Ação", "Ficção Científica", "Drama"],
+        "classificacao": "18",
+        "popularidade": 9.0,
+        "autor": "CD Projekt Red / Studio Trigger",
+        "personagens": [
+            {"nome": "David Martinez", "descricao": "O protagonista que entra no submundo do crime para sobreviver e acaba se perdendo em sua busca por poder."},
+            {"nome": "Lucy", "descricao": "Uma 'netrunner' habilidosa e misteriosa que sonha em ir para a Lua e se torna a mentora e interesse amoroso de David."},
+            {"nome": "Maine", "descricao": "O líder veterano da equipe de mercenários que recruta David, servindo como uma figura paterna para ele."}
+        ],
+        "arcos": [
+            {
+                "arco": "Edgerunners",
+                "resumo": "Após uma tragédia pessoal, o jovem David Martinez instala um implante cibernético militar e se torna um mercenário (edgerunner). Ele se junta a uma equipe liderada por Maine e se apaixona pela netrunner Lucy, mergulhando em um mundo de violência e intrigas corporativas enquanto luta para não sucumbir à ciberpsicose."
+            }
+        ]
+    },
+    {
+        "Nome": "Dandadan",
+        "descricao": "Momo Ayase, uma colegial que acredita em fantasmas, e Okarun, um colega obcecado por alienígenas, fazem uma aposta para provar quem está certo. Eles visitam lugares associados ao ocultismo e ao paranormal e descobrem que ambos estavam certos. Juntos, eles precisam lutar contra seres sobrenaturais usando seus novos e bizarros poderes.",
+        "ano": 2024,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G79H23V90/dandadan", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "N/A",
+        "genero": ["Ação", "Comédia", "Ficção Científica", "Romance"],
+        "classificacao": "14",
+        "popularidade": 7.5,
+        "autor": "Yukinobu Tatsu",
+        "personagens": [
+            {"nome": "Momo Ayase", "descricao": "Uma garota espirituosa que ganha poderes psicocinéticos."},
+            {"nome": "Ken Takakura (Okarun)", "descricao": "Um nerd tímido que é possuído por um espírito e ganha super velocidade e força."},
+            {"nome": "Turbo Granny", "descricao": "Um espírito poderoso e antagonista inicial que acaba se envolvendo com os protagonistas."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Início do Caos",
+                "resumo": "Momo Ayase, que acredita em fantasmas, e Okarun, que acredita em alienígenas, fazem uma aposta e acabam descobrindo que ambos estão certos. Eles ganham poderes bizarros e são forçados a lutar contra seres sobrenaturais para recuperar partes roubadas de seus corpos, com a ajuda de aliados ainda mais estranhos."
+            }
+        ]
+    },
+    {
+        "Nome": "Death Note",
+        "descricao": "A história se concentra em Light Yagami, um estudante genial do ensino médio que descobre um caderno sobrenatural chamado 'Death Note'. Com ele, é possível matar qualquer pessoa cujo nome seja escrito no caderno. Light então inicia uma cruzada para limpar o mundo do mal, o que o coloca em um jogo de gato e rato com um detetive genial conhecido como L.",
+        "ano": 2006,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/70204970", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.9",
+        "genero": ["Mistério"],
+        "classificacao": "14",
+        "popularidade": 9.7,
+        "autor": "Tsugumi Ohba",
+        "personagens": [
+            {"nome": "Light Yagami (Kira)", "descricao": "Estudante genial que encontra o Death Note e o usa para criar um 'novo mundo' livre de criminosos."},
+            {"nome": "L Lawliet", "descricao": "O maior detetive do mundo, encarregado de descobrir a identidade de Kira e levá-lo à justiça."},
+            {"nome": "Ryuk", "descricao": "O Shinigami que originalmente deixou o Death Note cair na Terra por tédio, observando as ações de Light com interesse."},
+            {"nome": "Misa Amane", "descricao": "Uma famosa modelo que se apaixona por Kira e obtém seu próprio Death Note, tornando-se uma aliada perigosa."},
+            {"nome": "Near (Nate River)", "descricao": "Um dos sucessores de L, um jovem gênio que lidera a investigação contra Kira na segunda metade da história."},
+            {"nome": "Mello (Mihael Keehl)", "descricao": "O segundo sucessor de L, que usa métodos mais agressivos e se alia à máfia para tentar capturar Kira."},
+            {"nome": "Soichiro Yagami", "descricao": "Pai de Light e chefe da força-tarefa japonesa, um homem justo dividido entre seu dever e sua família."}
+        ],
+        "arcos": [
+            {
+                "arco": "Kira vs. L",
+                "resumo": "O estudante genial Light Yagami encontra o Death Note e começa a executar criminosos como 'Kira'. Sua cruzada por um 'novo mundo' o coloca em um intenso jogo de gato e rato com L, o maior detetive do mundo, que está determinado a expor sua identidade e levá-lo à justiça."
+            }
+        ]
+    },
+    {
+        "Nome": "Demon Slayer: Kimetsu no Yaiba",
+        "descricao": "Após ter sua família massacrada por um demônio e sua irmã Nezuko transformada em uma, Tanjiro Kamado inicia uma jornada para se tornar um caçador de demônios, buscando uma forma de curar sua irmã e vingar sua família.",
+        "ano": 2019,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81091393", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.6",
+        "genero": ["Ação", "Aventura", "Fantasia"],
+        "classificacao": "14",
+        "popularidade": 9.6,
+        "autor": "Koyoharu Gotouge",
+        "personagens": [
+            {"nome": "Tanjiro Kamado", "descricao": "Um jovem gentil com um olfato apurado, que se torna um caçador de demônios determinado a proteger sua irmã."},
+            {"nome": "Nezuko Kamado", "descricao": "Irmã de Tanjiro, transformada em demônio, mas que retém parte de sua humanidade e luta para proteger os humanos."},
+            {"nome": "Zenitsu Agatsuma", "descricao": "Um caçador de demônios medroso que, quando inconsciente, libera um poder imenso com sua única técnica."},
+            {"nome": "Inosuke Hashibira", "descricao": "Um caçador de demônios selvagem e impulsivo, criado por javalis, que usa duas espadas e uma máscara de javali."},
+            {"nome": "Muzan Kibutsuji", "descricao": "O primeiro demônio e o principal antagonista, responsável pela transformação de Nezuko e pela morte da família Kamado."}
+        ],
+        "arcos": [
+            {
+                "arco": "Seleção Final",
+                "resumo": "Após sua família ser massacrada e sua irmã Nezuko ser transformada em demônio, Tanjiro treina sob a tutela de Sakonji Urokodaki. Ele aprende a Respiração da Água e participa da perigosa Seleção Final para se tornar um Caçador de Demônios oficial."
+            },
+            {
+                "arco": "Trem Infinito",
+                "resumo": "Tanjiro, Nezuko, Zenitsu e Inosuke se juntam ao Hashira das Chamas, Kyojuro Rengoku, para investigar desaparecimentos em um trem. Eles enfrentam Enmu, um dos Doze Kizuki, em uma batalha de sonhos e realidade que testa seus limites."
+            }
+        ]
+    },
+    {
+        "Nome": "Diário de uma Apotecária",
+        "descricao": "Maomao, uma jovem apotecária, é sequestrada e forçada a trabalhar como serva no palácio imperial. Usando seu conhecimento sobre ervas e venenos, ela começa a resolver mistérios médicos e intrigas na corte, chamando a atenção de um belo e astuto eunuco, Jinshi.",
+        "ano": 2023,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G3KHEV02P/the-apothecary-diaries", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.1",
+        "genero": ["Mistério", "Romance", "Drama"],
+        "classificacao": "12",
+        "popularidade": 8.6,
+        "autor": "Natsu Hyuuga",
+        "personagens": [
+            {"nome": "Maomao", "descricao": "A protagonista inteligente e curiosa, fascinada por venenos e medicina, que usa sua lógica para desvendar casos complexos."},
+            {"nome": "Jinshi", "descricao": "Um oficial de alto escalão do palácio, cuja beleza esconde uma mente afiada e um interesse crescente pelas habilidades de Maomao."}
+        ],
+        "arcos": [
+            {
+                "arco": "Mistérios da Corte Interna",
+                "resumo": "Maomao, uma apotecária, é forçada a trabalhar no palácio imperial. Seu conhecimento sobre venenos e medicina rapidamente chama a atenção do eunuco Jinshi, e ela se torna a provadora de veneno da consorte imperial. Maomao começa a desvendar uma série de mistérios médicos e intrigas que assolam a corte."
+            }
+        ]
+    },
+    {
+        "Nome": "Dragon Ball Z",
+        "descricao": "Dragon Ball Z segue as aventuras de Goku que, junto com seus companheiros, defende a Terra contra uma variedade de vilões, que vão desde conquistadores espaciais e andróides até criaturas mágicas. A série é famosa por suas longas e intensas batalhas.",
+        "ano": 1989,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G8DHV7W21/dragon-ball-z", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.8",
+        "genero": ["Ação", "Aventura", "Fantasia", "Comédia"],
+        "classificacao": "12",
+        "popularidade": 9.5,
+        "autor": "Akira Toriyama",
+        "personagens": [
+            {"nome": "Goku", "descricao": "O herói principal, um Saiyajin criado na Terra que constantemente se supera para proteger o universo."},
+            {"nome": "Vegeta", "descricao": "Príncipe dos Saiyajins, começa como um vilão e se torna um dos maiores aliados de Goku."},
+            {"nome": "Gohan", "descricao": "Filho de Goku, um híbrido de Saiyajin e humano com um potencial de poder imenso, crucial em várias sagas."},
+            {"nome": "Piccolo", "descricao": "Inicialmente um inimigo de Goku, torna-se seu aliado e mentor de Gohan, sendo uma figura paterna para ele."},
+            {"nome": "Trunks (do Futuro)", "descricao": "Filho de Vegeta vindo de um futuro apocalíptico para alertar os Guerreiros Z sobre a ameaça dos Androides."},
+            {"nome": "Kuririn", "descricao": "O melhor amigo de Goku, um humano corajoso que participa de quase todas as batalhas, apesar de suas limitações."},
+            {"nome": "Freeza", "descricao": "Um dos vilões mais icônicos, um tirano galáctico responsável pela destruição do planeta dos Saiyajins."},
+            {"nome": "Cell", "descricao": "Uma bio-criatura perfeita criada para absorver os Guerreiros Z e se tornar o ser mais poderoso do universo."},
+            {"nome": "Majin Buu", "descricao": "O último grande vilão de Dragon Ball Z, uma criatura mágica com múltiplas formas e um poder destrutivo imenso."}
+        ],
+        "arcos": [
+            {
+                "arco": "Saga Saiyajin",
+                "resumo": "Goku descobre sua herança Saiyajin com a chegada de seu irmão Raditz. Após se sacrificar para derrotá-lo, os Guerreiros Z treinam para a chegada de dois Saiyajins ainda mais poderosos, Vegeta e Nappa, que ameaçam destruir a Terra."
+            }
+        ]
+    },
+    {
+        "Nome": "Dungeon Meshi (Delicious in Dungeon)",
+        "descricao": "Após sua irmã Falin ser devorada por um dragão no fundo de uma masmorra, o aventureiro Laios e seu grupo perdem todos os seus suprimentos. Para salvá-la antes que seja digerida, Laios tem uma ideia brilhante: sobreviver comendo os monstros que encontrarem pelo caminho. [2, 5, 9]",
+        "ano": 2024,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81564992", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.0",
+        "genero": ["Comédia", "Fantasia", "Aventura"],
+        "classificacao": "10",
+        "popularidade": 8.4,
+        "autor": "Ryoko Kui",
+        "personagens": [
+            {"nome": "Laios Touden", "descricao": "O líder do grupo, um espadachim habilidoso cujo fascínio por monstros se estende a um desejo secreto de saber o gosto deles. [2, 30]"},
+            {"nome": "Marcille Donato", "descricao": "Uma maga élfica cautelosa e poderosa, que inicialmente reluta em comer monstros, mas acaba se adaptando. [2, 30]"},
+            {"nome": "Chilchuck Tims", "descricao": "Um halfling mestre em armadilhas e fechaduras, que age como a voz da razão (e do nojo) no grupo. [2, 30]"},
+            {"nome": "Senshi", "descricao": "Um anão guerreiro e cozinheiro experiente que vive na masmorra há anos, especialista em transformar monstros em refeições deliciosas. [2, 30]"}
+        ],
+        "arcos": [
+            {
+                "arco": "Cozinhando na Masmorra",
+                "resumo": "Após sua irmã ser devorada por um dragão, Laios e seu grupo decidem economizar dinheiro comendo os monstros da masmorra. Com a ajuda do cozinheiro Senshi, eles aprendem a transformar criaturas perigosas em refeições deliciosas enquanto descem cada vez mais fundo para resgatar Falin antes que ela seja digerida."
+            }
+        ]
+    },
+    {
+        "Nome": "Erased",
+        "descricao": "Satoru Fujinuma possui uma habilidade chamada 'Revival', que o envia de volta no tempo momentos antes de um acidente para que ele possa impedi-lo. Quando sua mãe é assassinada, ele é enviado 18 anos no passado, para sua infância, dando-lhe a chance de impedir não apenas a morte dela, mas também uma série de sequestros que ocorreram em sua cidade natal.",
+        "ano": 2016,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6J075Q2R/erased", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.5",
+        "genero": ["Mistério", "Drama"],
+        "classificacao": "14",
+        "popularidade": 8.8,
+        "autor": "Kei Sanbe",
+        "personagens": [
+            {"nome": "Satoru Fujinuma", "descricao": "Um homem de 29 anos que retorna ao seu corpo de 10 anos para resolver o mistério que assombrou sua vida."},
+            {"nome": "Kayo Hinazuki", "descricao": "Uma das colegas de classe de Satoru e a primeira vítima do sequestrador em série."},
+            {"nome": "Airi Katagiri", "descricao": "Colega de trabalho de Satoru no presente, que acredita em sua inocência e o ajuda."}
+        ],
+        "arcos": [
+            {
+                "arco": "Revival",
+                "resumo": "Quando sua mãe é assassinada, Satoru Fujinuma é enviado 18 anos no passado por sua habilidade 'Revival'. De volta à sua infância, ele tem a chance de impedir não apenas a morte dela, mas também uma série de sequestros que assombraram sua cidade. Com a mente de um adulto em um corpo de criança, ele corre contra o tempo para mudar o futuro."
+            }
+        ]
+    },
+    {
+        "Nome": "Fire Force",
+        "descricao": "Em um mundo onde a combustão humana espontânea transforma pessoas em monstros de fogo chamados 'Infernais', uma força-tarefa especial, a Fire Force, é criada para combatê-los. Shinra Kusakabe, um jovem com a habilidade de controlar o fogo com os pés, se junta à 8ª Brigada para salvar a humanidade e descobrir a verdade por trás do incêndio que matou sua família. [8, 11, 17]",
+        "ano": 2019,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GYQWNXPZY/fire-force", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "7.6",
+        "genero": ["Ação", "Fantasia", "Ficção Científica", "Mistério"],
+        "classificacao": "14",
+        "popularidade": 8.0,
+        "autor": "Atsushi Ohkubo",
+        "personagens": [
+            {"nome": "Shinra Kusakabe", "descricao": "Um pirocinético de terceira geração conhecido como 'Pegadas do Diabo', determinado a ser um herói. [15]"},
+            {"nome": "Arthur Boyle", "descricao": "Um pirocinético que se autodenomina o 'Rei Cavaleiro' e usa uma espada de plasma, sendo um rival amigável de Shinra."},
+            {"nome": "Maki Oze", "descricao": "Uma ex-militar e pirocinética de segunda geração, habilidosa em combate corpo a corpo e no controle de chamas."},
+            {"nome": "Akitaru Ōbi", "descricao": "O capitão da 8ª Brigada, um humano sem poderes de fogo, mas com força e liderança admiráveis."}
+        ],
+        "arcos": [
+            {
+                "arco": "Investigação dos Vestes Brancas",
+                "resumo": "Shinra Kusakabe se junta à 8ª Brigada da Fire Force para combater os 'Infernais' e descobrir a verdade sobre o incêndio que matou sua família. A investigação os leva a uma conspiração envolvendo uma seita apocalíptica conhecida como 'Vestes Brancas', que busca recriar o Grande Cataclismo."
+            },
+            {
+                "arco": "A Caça aos Pilares",
+                "resumo": "A luta contra os Vestes Brancas se intensifica. Shinra e a 8ª Brigada viajam para a China para descobrir mais sobre o Adolla Burst e os 'Pilares', indivíduos cruciais para os planos do Pregador. A verdade sobre o mundo e a combustão humana começa a ser revelada."
+            },
+            {
+                "arco": "O Grande Cataclismo",
+                "resumo": "O arco final da história, onde a Fire Force e seus aliados se unem para a batalha decisiva contra o Pregador e os Vestes Brancas para impedir o segundo Grande Cataclismo e salvar o mundo da destruição total."
+            }
+        ]
+    },
+    {
+        "Nome": "Frieren e a Jornada para o Além",
+        "descricao": "Após a derrota do Rei Demônio, a maga elfa Frieren, parte de um grupo de heróis, se despede de seus companheiros. Como os elfos vivem muito mais, ela testemunha a morte de seus amigos e embarca em uma nova jornada para entender melhor os humanos e suas emoções.",
+        "ano": 2023,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GG5H5XQX4/frieren-beyond-journeys-end", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "9.2",
+        "genero": ["Aventura", "Fantasia", "Drama"],
+        "classificacao": "10",
+        "popularidade": 9.4,
+        "autor": "Kanehito Yamada",
+        "personagens": [
+            {"nome": "Frieren", "descricao": "Uma maga elfa poderosa, mas socialmente desajeitada, que busca se conectar com o legado de seus amigos falecidos."},
+            {"nome": "Fern", "descricao": "A aprendiz de Frieren, uma jovem maga humana calma e madura que atua como a figura materna do grupo."},
+            {"nome": "Stark", "descricao": "Um jovem guerreiro talentoso, mas extremamente medroso, que se junta a Frieren e Fern em sua jornada."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Jornada para o Além",
+                "resumo": "Após a morte de seus companheiros heróis, a maga elfa Frieren percebe sua falta de compreensão sobre as emoções humanas. Ela embarca em uma nova jornada para o 'lugar onde as almas descansam', refazendo o caminho de sua aventura original. Acompanhada por novos aprendizes, ela revisita memórias e aprende o valor das conexões que antes considerava passageiras."
+            }
+        ]
+    },
+    {
+        "Nome": "Fullmetal Alchemist: Brotherhood",
+        "descricao": "Dois irmãos, Edward e Alphonse Elric, buscam a Pedra Filosofal para restaurar seus corpos após uma tentativa de transmutação humana dar terrivelmente errado. A jornada os leva a descobrir uma conspiração sombria que ameaça todo o país.",
+        "ano": 2009,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6J0G49DR/fullmetal-alchemist-brotherhood", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/70204981", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "9.1",
+        "genero": ["Ação", "Aventura", "Fantasia", "Drama", "Mistério"],
+        "classificacao": "14",
+        "popularidade": 9.9,
+        "autor": "Hiromu Arakawa",
+        "personagens": [
+            {"nome": "Edward Elric", "descricao": "O 'Alquimista de Aço', o mais jovem Alquimista Federal da história, determinado e impulsivo."},
+            {"nome": "Alphonse Elric", "descricao": "Irmão mais novo de Edward, cuja alma está presa a uma armadura. É calmo e age como a consciência de Ed."},
+            {"nome": "Roy Mustang", "descricao": "O 'Alquimista das Chamas', um oficial ambicioso que planeja se tornar o líder do país para mudá-lo por dentro."},
+            {"nome": "Winry Rockbell", "descricao": "Amiga de infância dos irmãos Elric e sua mecânica de automail, oferecendo suporte técnico e emocional."},
+            {"nome": "Scar", "descricao": "Um sobrevivente da Guerra de Ishval que busca vingança contra os Alquimistas Federais."},
+            {"nome": "Pai (Homúnculo)", "descricao": "O principal antagonista, o criador dos homúnculos, com um plano de séculos para alcançar a divindade."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Busca pela Pedra Filosofal",
+                "resumo": "Os irmãos Edward e Alphonse Elric buscam a lendária Pedra Filosofal para restaurar seus corpos. A jornada os coloca contra os Homúnculos, seres imortais que servem a um mestre misterioso, e os leva a descobrir uma conspiração militar que ameaça todo o país de Amestris."
+            },
+            {
+                "arco": "O Dia Prometido",
+                "resumo": "A verdade sobre a criação dos Homúnculos e o plano de seu 'Pai' é revelada. Heróis de todo o país se unem para a batalha final no 'Dia Prometido', um evento que decidirá o destino da nação e da própria humanidade em uma transmutação em escala nacional."
+            }
+        ]
+    },
+    {
+        "Nome": "Gachiakuta",
+        "descricao": "Em um mundo onde os ricos vivem em uma cidade próspera e os pobres são exilados em um abismo cheio de lixo e monstros, Rudo, um jovem do gueto, é falsamente acusado de assassinato e jogado no abismo. Lá, ele descobre a habilidade de dar vida a objetos e se junta a um grupo de 'limpadores' para lutar e descobrir a verdade.",
+        "ano": 2025,
+        "plataformas": [],
+        "imdb": "N/A",
+        "genero": ["Ação", "Fantasia"],
+        "classificacao": "14",
+        "popularidade": 7.3,
+        "autor": "Kei Urana",
+        "personagens": [
+            {"nome": "Rudo", "descricao": "O protagonista que busca vingança e uma forma de limpar seu nome após ser traído."},
+            {"nome": "Engine", "descricao": "Um dos 'limpadores' que encontra Rudo no abismo e o recruta."},
+            {"nome": "Zanka", "descricao": "Um limpador veterano e habilidoso que serve como mentor para Rudo."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Abismo",
+                "resumo": "Rudo é falsamente acusado de assassinato e jogado no Abismo, um lugar para onde todo o lixo da sociedade é descartado. Lá, ele descobre a habilidade de dar vida a objetos e se junta aos 'Limpadores', um grupo que luta contra monstros de lixo, buscando vingança e uma forma de limpar seu nome."
+            }
+        ]
+    },
+    {
+        "Nome": "Ghost in the Shell: Stand Alone Complex",
+        "descricao": "Em um futuro cyberpunk, a Major Motoko Kusanagi, uma ciborgue, lidera a Seção 9, uma força-tarefa de elite que lida com crimes cibernéticos e terrorismo. A série explora temas de identidade e consciência em uma era tecnológica.",
+        "ano": 2002,
+        "plataformas": [],
+        "imdb": "8.5",
+        "genero": ["Ficção Científica", "Ação"],
+        "classificacao": "14",
+        "popularidade": 8.9,
+        "autor": "Masamune Shirow",
+        "personagens": [
+            {"nome": "Motoko Kusanagi", "descricao": "A líder de campo da Seção 9, uma ciborgue completa que questiona sua própria humanidade."},
+            {"nome": "Batou", "descricao": "O segundo em comando, um ex-militar com implantes cibernéticos, leal à Major."},
+            {"nome": "Togusa", "descricao": "O membro menos ciberneticamente modificado da equipe, oferecendo uma perspectiva mais humana."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Homem Risonho",
+                "resumo": "A Seção 9, liderada pela Major Motoko Kusanagi, investiga um complexo caso de ciberterrorismo envolvendo o 'Homem Risonho', um hacker de elite que expõe a corrupção entre corporações e o governo. O arco explora temas de identidade, originalidade e a natureza da consciência em uma sociedade cibernética."
+            }
+        ]
+    },
+    {
+        "Nome": "Great Teacher Onizuka (GTO)",
+        "descricao": "Eikichi Onizuka, um ex-líder de gangue de motoqueiros, decide se tornar o maior professor do Japão. Ele consegue um emprego em uma escola particular, mas recebe a turma mais problemática, usando seus métodos nada ortodoxos para resolver os problemas dos alunos.",
+        "ano": 1999,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6P54G5E6/great-teacher-onizuka", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.5",
+        "genero": ["Comédia", "Drama"],
+        "classificacao": "14",
+        "popularidade": 8.6,
+        "autor": "Tohru Fujisawa",
+        "personagens": [
+            {"nome": "Eikichi Onizuka", "descricao": "O professor pervertido, mas de bom coração, que ensina lições de vida em vez de matérias escolares."},
+            {"nome": "Azusa Fuyutsuki", "descricao": "Uma professora colega de Onizuka, que inicialmente desaprova seus métodos, mas acaba se tornando sua aliada."},
+            {"nome": "Noboru Yoshikawa", "descricao": "Um dos primeiros alunos que Onizuka ajuda, salvando-o do bullying severo."}
+        ],
+        "arcos": [
+            {
+                "arco": "Professor da Turma 3-4",
+                "resumo": "Eikichi Onizuka, um ex-líder de gangue, se torna professor da problemática turma 3-4. Usando seus métodos nada ortodoxos e lições de vida, ele quebra as barreiras de cada aluno, lidando com bullying, problemas familiares e traumas, enquanto tenta se tornar o 'Great Teacher Onizuka'."
+            }
+        ]
+    },
+    {
+        "Nome": "Gurren Lagann",
+        "descricao": "Em um futuro distópico, a humanidade vive em vilas subterrâneas. Simon, um jovem escavador, e Kamina, um líder carismático, encontram um robô (Gunmen) e o usam para escapar para a superfície. Lá, eles se juntam a uma rebelião para libertar a humanidade do tirânico Rei Espiral.",
+        "ano": 2007,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G62P4B3E6/gurren-lagann", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.3",
+        "genero": ["Ação", "Aventura", "Ficção Científica", "Comédia", "Drama"],
+        "classificacao": "14",
+        "popularidade": 8.8,
+        "autor": "Hiroyuki Imaishi",
+        "personagens": [
+            {"nome": "Simon", "descricao": "O protagonista que evolui de um garoto tímido para o maior herói da humanidade, movido pela fé de seu amigo."},
+            {"nome": "Kamina", "descricao": "O 'irmão' de Simon, um homem de espírito indomável cujo lema é 'Acredite no eu que acredita em você'."},
+            {"nome": "Yoko Littner", "descricao": "Uma habilidosa atiradora da resistência da superfície que se torna uma figura central na equipe."}
+        ],
+        "arcos": [
+            {
+                "arco": "Batalha da Superfície",
+                "resumo": "Simon, um escavador, e Kamina, um líder carismático, escapam de sua vila subterrânea e chegam à superfície. Eles se juntam à resistência e, usando o robô Lagann, formam o poderoso Gurren Lagann para lutar contra os Homens-Fera e libertar a humanidade do tirânico Rei Espiral."
+            }
+        ]
+    },
+    {
+        "Nome": "Hunter x Hunter (2011)",
+        "descricao": "Gon Freecss descobre que seu pai, que ele acreditava estar morto, é um 'Hunter' lendário. Para encontrá-lo, Gon decide se tornar um Hunter também, enfrentando perigos e fazendo amigos em sua jornada.",
+        "ano": 2011,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GY3VKX1MR/hunter-x-hunter", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/80000452", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "9.0",
+        "genero": ["Ação", "Aventura", "Fantasia", "Drama"],
+        "classificacao": "14",
+        "popularidade": 9.8,
+        "autor": "Yoshihiro Togashi",
+        "personagens": [
+            {"nome": "Gon Freecss", "descricao": "Um garoto otimista e talentoso que busca seu pai e se aventura no mundo dos Hunters."},
+            {"nome": "Killua Zoldyck", "descricao": "Membro de uma famosa família de assassinos que se torna o melhor amigo de Gon."},
+            {"nome": "Kurapika", "descricao": "O último sobrevivente de seu clã, buscando vingança contra a Trupe Fantasma."},
+            {"nome": "Leorio Paradinight", "descricao": "Um aspirante a médico que deseja se tornar Hunter para financiar seus estudos."}
+        ],
+        "arcos": [
+            {
+                "arco": "Yorknew City",
+                "resumo": "Gon, Killua, Kurapika e Leorio se reencontram em Yorknew City durante um leilão clandestino. Kurapika busca vingança contra a Trupe Fantasma, o grupo que massacrou seu clã, e se envolve em uma batalha mortal, enquanto Gon e Killua tentam ajudá-lo e ganhar dinheiro."
+            }
+        ]
+    },
+    {
+        "Nome": "Jujutsu Kaisen",
+        "descricao": "Yuji Itadori, um estudante com força física sobre-humana, engole um objeto amaldiçoado para proteger seus amigos e acaba se tornando o hospedeiro de Sukuna, um poderoso demônio. Ele se junta a uma escola de feiticeiros para aprender a controlar seus novos poderes e combater maldições.",
+        "ano": 2020,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G4PH0WEKE/jujutsu-kaisen", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81278456", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.5",
+        "genero": ["Ação", "Fantasia"],
+        "classificacao": "16",
+        "popularidade": 9.5,
+        "autor": "Gege Akutami",
+        "personagens": [
+            {"nome": "Yuji Itadori", "descricao": "Protagonista otimista e altruísta que se torna o recipiente de Sukuna, o Rei das Maldições."},
+            {"nome": "Megumi Fushiguro", "descricao": "Um feiticeiro Jujutsu talentoso e reservado que usa sombras para invocar criaturas (shikigami)."},
+            {"nome": "Nobara Kugisaki", "descricao": "Uma feiticeira Jujutsu confiante e determinada que usa um martelo e pregos em suas técnicas amaldiçoadas."},
+            {"nome": "Satoru Gojo", "descricao": "O feiticeiro Jujutsu mais forte do mundo e mentor do trio principal, conhecido por sua personalidade irreverente e poder avassalador."},
+            {"nome": "Ryomen Sukuna", "descricao": "Uma maldição lendária e sádica que reside no corpo de Yuji, esperando uma chance para retomar seu poder."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Recipiente de Sukuna",
+                "resumo": "Yuji Itadori engole um dedo amaldiçoado para salvar seus amigos e se torna o hospedeiro de Ryomen Sukuna. Ele é sentenciado à morte, mas Satoru Gojo adia a execução para que Yuji possa encontrar todos os dedos de Sukuna. Yuji se junta à Escola Jujutsu de Tóquio, aprendendo a lutar contra maldições."
+            }
+        ]
+    },
+    {
+        "Nome": "Kaiju No. 8",
+        "descricao": "No Japão, monstros gigantes conhecidos como 'Kaiju' atacam regularmente. Kafka Hibino, um homem de 32 anos que trabalha limpando os restos dos Kaijus, sonha em se juntar à Força de Defesa. Após um incidente, ele ganha a habilidade de se transformar em um Kaiju e, secretamente, usa seu poder para lutar contra as ameaças.",
+        "ano": 2024,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G5PHNM7P1/kaiju-no-8", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.2",
+        "genero": ["Ação", "Ficção Científica", "Comédia"],
+        "classificacao": "12",
+        "popularidade": 8.7,
+        "autor": "Naoya Matsumoto",
+        "personagens": [
+            {"nome": "Kafka Hibino (Kaiju No. 8)", "descricao": "O protagonista que, apesar da idade, não desiste de seu sonho e agora precisa esconder sua identidade de Kaiju."},
+            {"nome": "Reno Ichikawa", "descricao": "Um jovem recruta que trabalha com Kafka e o inspira a tentar entrar na Força de Defesa novamente."},
+            {"nome": "Mina Ashiro", "descricao": "Amiga de infância de Kafka e a capitã da Terceira Divisão da Força de Defesa, uma das soldados mais fortes do Japão."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Recruta Kaiju",
+                "resumo": "Kafka Hibino, um limpador de restos de Kaiju, ganha a habilidade de se transformar em um monstro. Ele se junta à Força de Defesa para realizar seu sonho de infância, mas precisa esconder sua identidade como 'Kaiju No. 8' enquanto luta contra as ameaças e tenta provar seu valor como recruta."
+            }
+        ]
+    },
+    {
+        "Nome": "Kill la Kill",
+        "descricao": "Ryuko Matoi está em busca do assassino de seu pai, uma busca que a leva à Academia Honnouji, uma escola dominada por um conselho estudantil tirânico. Com a ajuda de uma 'Kamui' (uniforme divino) chamada Senketsu, ela desafia a presidente do conselho, Satsuki Kiryuin, e seu exército.",
+        "ano": 2013,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6VGEG59R/kill-la-kill", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "7.9",
+        "genero": ["Ação", "Comédia", "Fantasia", "Ficção Científica"],
+        "classificacao": "14",
+        "popularidade": 8.2,
+        "autor": "Hiroyuki Imaishi",
+        "personagens": [
+            {"nome": "Ryuko Matoi", "descricao": "A protagonista rebelde que luta usando metade de uma tesoura gigante e o uniforme vivo Senketsu."},
+            {"nome": "Satsuki Kiryuin", "descricao": "A presidente autoritária da Academia Honnouji, que governa com mão de ferro e possui seu próprio Kamui, Junketsu."},
+            {"nome": "Mako Mankanshoku", "descricao": "A melhor amiga excêntrica e hiperativa de Ryuko, que fornece alívio cômico e apoio moral."}
+        ],
+        "arcos": [
+            {
+                "arco": "Academia Honnouji",
+                "resumo": "Ryuko Matoi chega à Academia Honnouji em busca do assassino de seu pai. Com a ajuda de Senketsu, um uniforme vivo, ela desafia a presidente do conselho estudantil, Satsuki Kiryuin, e sua elite, os Quatro de Elite. A batalha por poder e vingança revela uma conspiração global envolvendo as 'Fibras de Vida'."
+            }
+        ]
+    },
+    {
+        "Nome": "Lord of Mysteries",
+        "descricao": "Em um mundo vitoriano movido a vapor, onde horrores ocultos e sociedades secretas prosperam, um jovem chamado Klein Moretti acorda em um novo corpo. Ele é arrastado para um mundo de 'Beyonders', pessoas com poderes sobrenaturais, e se torna 'O Louco', uma figura enigmática em uma jornada para descobrir a verdade e voltar para casa. [1, 37, 40]",
+        "ano": 2025,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/series/GZJH3D8K1/lord-of-mysteries", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "9.3",
+        "genero": ["Fantasia", "Mistério", "Aventura"],
+        "classificacao": "14",
+        "popularidade": 8.0,
+        "autor": "Cuttlefish That Loves Diving",
+        "personagens": [
+            {"nome": "Klein Moretti", "descricao": "O protagonista que, após um ritual misterioso, transmigra para um novo mundo, onde deve navegar por conspirações e poderes arcanos. [1, 37]"},
+            {"nome": "Audrey Hall", "descricao": "Uma nobre que se junta ao 'Clube de Tarô' de Klein, buscando emoção e poder além de sua vida protegida."},
+            {"nome": "Alger Wilson", "descricao": "Um marinheiro e membro de uma igreja ortodoxa que também se junta ao clube, buscando poder para seus próprios fins."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Louco",
+                "resumo": "Klein Moretti transmigra para um mundo vitoriano e se torna um 'Beyonder', um indivíduo com poderes sobrenaturais. Ele assume a identidade de 'O Louco' e cria o Clube de Tarô, uma organização secreta onde ele e outros Beyonders trocam informações e buscam poder, enquanto Klein tenta encontrar um caminho de volta para casa."
+            }
+        ]
+    },
+    {
+        "Nome": "Made in Abyss",
+        "descricao": "Uma jovem órfã chamada Riko sonha em se tornar uma 'Apito Branco' como sua mãe e explorar o 'Abismo', um sistema de cavernas misterioso e perigoso. Ela se junta a Reg, um robô com aparência de garoto, para descer às profundezas do Abismo em busca de sua mãe, sabendo que a jornada pode não ter volta.",
+        "ano": 2017,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6NQJW50Y/made-in-abyss", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.4",
+        "genero": ["Aventura", "Fantasia", "Mistério", "Drama"],
+        "classificacao": "16",
+        "popularidade": 8.9,
+        "autor": "Akihito Tsukushi",
+        "personagens": [
+            {"nome": "Riko", "descricao": "Uma garota otimista e curiosa, determinada a explorar o Abismo apesar dos perigos."},
+            {"nome": "Reg", "descricao": "Um robô amnésico com armas poderosas, que se torna o protetor de Riko."},
+            {"nome": "Nanachi", "descricao": "Uma 'Narehate' (sobrevivente da maldição da 6ª camada) que ajuda Riko e Reg com seu conhecimento sobre o Abismo."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Descida ao Abismo",
+                "resumo": "A órfã Riko e o robô Reg iniciam sua jornada para as profundezas do Abismo em busca da mãe de Riko. Eles descobrem um mundo belo e brutal, enfrentando criaturas perigosas e as terríveis maldições de cada camada, que afetam corpo e mente de formas irreversíveis."
+            }
+        ]
+    },
+    {
+        "Nome": "Mob Psycho 100",
+        "descricao": "Shigeo 'Mob' Kageyama é um estudante com poderes psíquicos avassaladores. Para não perder o controle, ele tenta suprimir suas emoções. Mob trabalha para um falso médium, Reigen Arataka, enquanto tenta viver uma vida normal e entender seu lugar no mundo.",
+        "ano": 2016,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6NQ5D1GY/mob-psycho-100", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.6",
+        "genero": ["Ação", "Comédia"],
+        "classificacao": "12",
+        "popularidade": 9.1,
+        "autor": "ONE",
+        "personagens": [
+            {"nome": "Shigeo 'Mob' Kageyama", "descricao": "Um paranormal incrivelmente poderoso que só quer ser popular e controlar suas emoções."},
+            {"nome": "Reigen Arataka", "descricao": "O mentor charlatão de Mob, que, apesar de não ter poderes, é um mestre da persuasão e oferece conselhos de vida genuínos."},
+            {"nome": "Dimple", "descricao": "Um espírito maligno que, após ser derrotado por Mob, passa a segui-lo na esperança de usar seu poder."}
+        ],
+        "arcos": [
+            {
+                "arco": "Introdução e Culto (LOL)",
+                "resumo": "Shigeo 'Mob' Kageyama, um paranormal poderoso, tenta suprimir suas emoções para viver uma vida normal. Ele trabalha para o falso médium Reigen Arataka e enfrenta um culto religioso, aprendendo a aceitar seus poderes com a ajuda de seu mestre e do Clube de Fisiculturismo."
+            }
+        ]
+    },
+    {
+        "Nome": "Monster",
+        "descricao": "Dr. Kenzo Tenma, um brilhante neurocirurgião, salva a vida de um garoto em vez da do prefeito da cidade, uma decisão que destrói sua carreira. Anos depois, o garoto ressurge como um monstro sociopata, e Tenma se sente responsável por parar a onda de crimes que ele inicia.",
+        "ano": 2004,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81333105", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.7",
+        "genero": ["Mistério", "Drama"],
+        "classificacao": "16",
+        "popularidade": 9.3,
+        "autor": "Naoki Urasawa",
+        "personagens": [
+            {"nome": "Kenzo Tenma", "descricao": "Um médico idealista que abandona tudo para caçar o 'monstro' que ele ajudou a criar."},
+            {"nome": "Johan Liebert", "descricao": "O antagonista carismático e manipulador, um gênio do mal que não deixa rastros."},
+            {"nome": "Nina Fortner (Anna Liebert)", "descricao": "Irmã gêmea de Johan, que vive uma vida normal até que seu passado a alcança."},
+            {"nome": "Inspetor Lunge", "descricao": "Um detetive genial da BKA que se torna obcecado em provar que Tenma é o verdadeiro assassino."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Caçada a Johan",
+                "resumo": "Após salvar a vida do garoto Johan Liebert, o Dr. Kenzo Tenma vê sua carreira destruída. Anos depois, Johan ressurge como um sociopata manipulador, e Tenma se torna o principal suspeito de seus crimes. Tenma abandona tudo para caçar Johan pela Alemanha, desvendando uma conspiração sombria que remonta a um orfanato experimental."
+            }
+        ]
+    },
+    {
+        "Nome": "Mushishi",
+        "descricao": "A série segue Ginko, um 'Mushi Master' que viaja pelo Japão feudal ajudando pessoas com problemas causados por 'Mushi' - formas de vida primordiais que existem sem propósito. Ginko busca entender essas criaturas e encontrar uma forma de coexistência pacífica entre Mushi e humanos.",
+        "ano": 2005,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6491WPV6/mushishi", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.5",
+        "genero": ["Mistério", "Fantasia", "Drama"],
+        "classificacao": "10",
+        "popularidade": 8.6,
+        "autor": "Yuki Urushibara",
+        "personagens": [
+            {"nome": "Ginko", "descricao": "O protagonista calmo e observador, que atrai Mushi e dedica sua vida a estudá-los e a resolver os problemas que causam."},
+            {"nome": "Mushi", "descricao": "As criaturas etéreas e sobrenaturais que são o foco de cada episódio, variando de inofensivas a perigosas."}
+        ],
+        "arcos": [
+            {
+                "arco": "Contos de Mushi",
+                "resumo": "A série segue Ginko, um 'Mestre de Mushi', que viaja pelo Japão feudal resolvendo casos misteriosos causados pelos Mushi, formas de vida primordiais. Cada episódio é uma história contida e contemplativa sobre a relação entre a humanidade e a natureza, explorando como os Mushi afetam a vida das pessoas."
+            }
+        ]
+    },
+    {
+        "Nome": "Naruto Shippuden",
+        "descricao": "Naruto Shippuden continua a história de Naruto Uzumaki em sua jornada para se tornar o maior ninja de sua vila. Anos após os eventos da série original, Naruto retorna à Vila da Folha e se reúne com seus amigos para enfrentar uma nova e poderosa organização de ninjas renegados, a Akatsuki.",
+        "ano": 2007,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6NQ5DWZ6/naruto-shippuden", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/80000603", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.7",
+        "genero": ["Ação", "Aventura", "Fantasia", "Comédia", "Drama"],
+        "classificacao": "12",
+        "popularidade": 9.6,
+        "autor": "Masashi Kishimoto",
+        "personagens": [
+            {"nome": "Naruto Uzumaki", "descricao": "Protagonista que busca se tornar Hokage e resgatar seu amigo Sasuke."},
+            {"nome": "Sasuke Uchiha", "descricao": "Rival de Naruto que busca poder para vingar seu clã."},
+            {"nome": "Sakura Haruno", "descricao": "Companheira de time de Naruto e Sasuke, torna-se uma ninja médica habilidosa."},
+            {"nome": "Kakashi Hatake", "descricao": "Líder do Time 7 e mentor de Naruto, conhecido como o 'Ninja que Copia' por seu Sharingan."},
+            {"nome": "Jiraiya", "descricao": "Um dos Sannin Lendários e mestre de Naruto, ensinando-o o Rasengan e a controlar o poder da Kyuubi."},
+            {"nome": "Shikamaru Nara", "descricao": "Um gênio estrategista e amigo de Naruto, conhecido por sua inteligência e preguiça."},
+            {"nome": "Gaara", "descricao": "Kazekage da Aldeia da Areia, antigo Jinchuuriki que se torna um dos maiores aliados de Naruto."},
+            {"nome": "Itachi Uchiha", "descricao": "Irmão mais velho de Sasuke, um ninja prodigioso que carrega um passado trágico e complexo."},
+            {"nome": "Pain (Nagato)", "descricao": "Líder da Akatsuki e um dos antagonistas mais poderosos, com o objetivo de trazer paz ao mundo através da dor."}
+        ],
+        "arcos": [
+            {
+                "arco": "Resgate do Kazekage",
+                "resumo": "Naruto retorna a Konoha após seu treinamento com Jiraiya. A Akatsuki, uma organização de ninjas renegados, captura Gaara, agora Kazekage, para extrair a Besta de Uma Cauda. O Time 7, liderado por Kakashi, parte em uma missão de resgate para a Aldeia da Areia."
+            }
+        ]
+    },
+    {
+        "Nome": "Neon Genesis Evangelion",
+        "descricao": "Em um mundo pós-apocalíptico, o jovem Shinji Ikari é recrutado pela organização NERV para pilotar um robô gigante chamado Evangelion e lutar contra seres monstruosos conhecidos como 'Anjos'. A série explora temas psicológicos profundos.",
+        "ano": 1995,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81033445", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.5",
+        "genero": ["Drama", "Ficção Científica"],
+        "classificacao": "14",
+        "popularidade": 9.4,
+        "autor": "Hideaki Anno",
+        "personagens": [
+            {"nome": "Shinji Ikari", "descricao": "O terceiro filho e piloto da Unidade-01, um jovem introvertido que luta com a depressão e o peso de suas responsabilidades."},
+            {"nome": "Rei Ayanami", "descricao": "A primeira filha e piloto da Unidade-00, uma garota enigmática e socialmente isolada."},
+            {"nome": "Asuka Langley Soryu", "descricao": "A segunda filha e piloto da Unidade-02, uma garota extrovertida e orgulhosa que busca validação através de suas habilidades."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Luta Contra os Anjos",
+                "resumo": "O jovem Shinji Ikari é forçado por seu pai a pilotar o Evangelion Unidade-01 para lutar contra seres monstruosos chamados 'Anjos'. Ao lado das pilotos Rei Ayanami e Asuka Langley, Shinji enfrenta os Anjos enquanto lida com seus próprios traumas psicológicos e descobre a sombria conspiração por trás da organização NERV."
+            }
+        ]
+    },
+    {
+        "Nome": "Odd Taxi",
+        "descricao": "A história segue Odokawa, um taxista morsa de 41 anos, cínico e solitário. Suas conversas com os passageiros excêntricos começam a se conectar, revelando um mistério em andamento sobre uma garota desaparecida. Tudo isso enquanto ele é perseguido pela polícia e pela yakuza.",
+        "ano": 2021,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G3KHEV031/odd-taxi", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.7",
+        "genero": ["Mistério", "Comédia", "Drama"],
+        "classificacao": "12",
+        "popularidade": 8.9,
+        "autor": "Kazuya Konomoto",
+        "personagens": [
+            {"nome": "Hiroshi Odokawa", "descricao": "O taxista protagonista, cujas observações afiadas o colocam no centro de uma teia de intrigas."},
+            {"nome": "Miho Shirakawa", "descricao": "Uma enfermeira alpaca que se preocupa com Odokawa e parece estar envolvida em atividades suspeitas."},
+            {"nome": "Dobu", "descricao": "Um babuíno yakuza de baixo escalão que força Odokawa a ajudá-lo em seus planos."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Mistério da Garota Desaparecida",
+                "resumo": "As conversas do taxista Odokawa com seus passageiros excêntricos começam a se conectar, revelando uma teia de intrigas em torno de uma garota desaparecida. Perseguido pela polícia e pela yakuza, Odokawa se vê no centro de um complexo quebra-cabeça de mistério, comédia e suspense, que culmina em uma revelação chocante."
+            }
+        ]
+    },
+    {
+        "Nome": "One Piece",
+        "descricao": "Monkey D. Luffy, um garoto cujo corpo ganhou as propriedades de borracha, parte em uma jornada para encontrar o tesouro supremo, o 'One Piece', e se tornar o Rei dos Piratas. Ele reúne uma tripulação diversificada para explorar a Grand Line.",
+        "ano": 1999,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GRMG8ZQZR/one-piece", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/80107103", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.9",
+        "genero": ["Ação", "Aventura", "Comédia", "Fantasia"],
+        "classificacao": "12",
+        "popularidade": 9.9,
+        "autor": "Eiichiro Oda",
+        "personagens": [
+            {"nome": "Monkey D. Luffy", "descricao": "O capitão dos Piratas do Chapéu de Palha, um jovem aventureiro e otimista com o poder da Gomu Gomu no Mi."},
+            {"nome": "Roronoa Zoro", "descricao": "O espadachim da tripulação que sonha em se tornar o melhor do mundo."},
+            {"nome": "Nami", "descricao": "A navegadora genial que sonha em desenhar um mapa do mundo inteiro."},
+            {"nome": "Sanji", "descricao": "O cozinheiro da tripulação, um mestre em artes marciais com as pernas."}
+        ],
+        "arcos": [
+            {
+                "arco": "Alabasta",
+                "resumo": "Os Piratas do Chapéu de Palha chegam ao reino desértico de Alabasta para ajudar a Princesa Vivi a impedir uma guerra civil. Eles descobrem que a rebelião é orquestrada pelo Shichibukai Crocodile, que planeja tomar o controle do país. Luffy e sua tripulação enfrentam a organização de Crocodile, a Baroque Works, em uma batalha para salvar o reino."
+            }
+        ]
+    },
+    {
+        "Nome": "Psycho-Pass",
+        "descricao": "Em um futuro onde é possível medir instantaneamente o potencial criminoso de uma pessoa (o 'Psycho-Pass'), a inspetora Akane Tsunemori se junta a uma unidade que caça criminosos latentes. Ela trabalha com 'Executores', criminosos que agem como cães de caça, e questiona a moralidade desse sistema perfeito.",
+        "ano": 2012,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G61P4D0E6/psycho-pass", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.2",
+        "genero": ["Ficção Científica", "Ação"],
+        "classificacao": "16",
+        "popularidade": 8.7,
+        "autor": "Gen Urobuchi",
+        "personagens": [
+            {"nome": "Akane Tsunemori", "descricao": "A inspetora novata e idealista que luta para manter sua humanidade dentro de um sistema opressor."},
+            {"nome": "Shinya Kogami", "descricao": "Um ex-inspetor que se tornou Executor, obcecado em resolver um caso que o levou à sua queda."},
+            {"nome": "Shogo Makishima", "descricao": "O principal antagonista, um gênio criminoso que é imune ao sistema Sibyl e busca expor suas falhas."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Sistema Sibyl",
+                "resumo": "A inspetora novata Akane Tsunemori se junta a uma unidade que caça criminosos latentes. Ela e o Executor Shinya Kogami perseguem Shogo Makishima, um gênio criminoso que é indetectável pelo Sistema Sibyl. O caso força Akane a questionar a moralidade de um sistema que julga as pessoas antes que cometam crimes."
+            }
+        ]
+    },
+    {
+        "Nome": "Puella Magi Madoka Magica",
+        "descricao": "Madoka Kaname, uma estudante comum, encontra uma criatura mágica chamada Kyubey que lhe oferece a chance de se tornar uma garota mágica. Em troca de lutar contra bruxas, ela pode ter qualquer desejo realizado. No entanto, o mundo das garotas mágicas é muito mais sombrio e perigoso do que parece.",
+        "ano": 2011,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GY8V1V20Y/puella-magi-madoka-magica", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.3",
+        "genero": ["Fantasia", "Drama", "Terror"],
+        "classificacao": "14",
+        "popularidade": 8.8,
+        "autor": "Magica Quartet (coletivo)",
+        "personagens": [
+            {"nome": "Madoka Kaname", "descricao": "A protagonista gentil e ingênua que pondera se deve ou não se tornar uma garota mágica."},
+            {"nome": "Homura Akemi", "descricao": "Uma garota mágica misteriosa e poderosa que tenta a todo custo impedir Madoka de fazer um contrato com Kyubey."},
+            {"nome": "Kyubey", "descricao": "A criatura que concede desejos, cuja verdadeira natureza e motivações são um dos maiores mistérios da série."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Contrato",
+                "resumo": "Madoka Kaname e sua amiga Sayaka encontram Kyubey, que lhes oferece a chance de se tornarem garotas mágicas. A misteriosa Homura Akemi tenta impedi-las, revelando a verdade sombria por trás do contrato: garotas mágicas estão destinadas a lutar contra bruxas e a sucumbir ao desespero, em um ciclo trágico que Homura tenta desesperadamente quebrar."
+            }
+        ]
+    },
+    {
+        "Nome": "Ranking of Kings",
+        "descricao": "A história segue Bojji, um príncipe surdo e pequeno que é ridicularizado por seu povo. Apesar de sua aparente fraqueza, ele sonha em se tornar o maior dos reis. Sua vida muda quando ele faz amizade com Kage, uma sombra sobrevivente de um clã de assassinos, que se torna seu primeiro amigo e aliado leal.",
+        "ano": 2021,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G79H23V81/ranking-of-kings", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.9",
+        "genero": ["Aventura", "Fantasia", "Comédia", "Drama"],
+        "classificacao": "12",
+        "popularidade": 9.1,
+        "autor": "Sōsuke Tōka",
+        "personagens": [
+            {"nome": "Bojji", "descricao": "O príncipe protagonista que, apesar de suas limitações físicas, possui um coração gigante e uma coragem imensa."},
+            {"nome": "Kage", "descricao": "O último de seu clã, uma criatura de sombra que entende Bojji e se dedica a ajudá-lo a alcançar seu sonho."},
+            {"nome": "Daida", "descricao": "Irmão mais novo de Bojji, que inicialmente o despreza, mas passa por um grande desenvolvimento."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Jornada de Bojji",
+                "resumo": "O príncipe Bojji, surdo e fraco, sonha em ser um grande rei. Com seu amigo Kage, uma sombra, ele parte em uma jornada para se tornar mais forte. Enquanto isso, uma conspiração se desenrola no reino, envolvendo seu irmão Daida e um espelho mágico. Bojji deve provar que a verdadeira força vem da coragem e do coração."
+            }
+        ]
+    },
+    {
+        "Nome": "Re:Zero - Starting Life in Another World",
+        "descricao": "Subaru Natsuki é subitamente transportado para um mundo de fantasia. Pouco depois de chegar, ele descobre que tem uma habilidade: 'Retorno Através da Morte', que o faz voltar a um 'ponto de controle' anterior toda vez que morre. Ele usa esse poder para salvar a si mesmo e às pessoas que ama, sofrendo traumas imensos a cada tentativa.",
+        "ano": 2016,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GR75Q020Y/rezero-starting-life-in-another-world", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.0",
+        "genero": ["Fantasia", "Drama", "Aventura", "Terror"],
+        "classificacao": "16",
+        "popularidade": 8.5,
+        "autor": "Tappei Nagatsuki",
+        "personagens": [
+            {"nome": "Subaru Natsuki", "descricao": "O protagonista que enfrenta a morte repetidamente para proteger seus novos amigos em um mundo desconhecido."},
+            {"nome": "Emilia", "descricao": "Uma meio-elfa de cabelos prateados e candidata ao trono, a quem Subaru dedica sua lealdade."},
+            {"nome": "Rem", "descricao": "Uma das empregadas da mansão onde Subaru vive, que se torna uma de suas aliadas mais devotas."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Mansão Roswaal",
+                "resumo": "Subaru Natsuki é transportado para um mundo de fantasia e ganha a habilidade de 'Retornar Através da Morte'. Ele se apaixona por Emilia e começa a trabalhar na mansão de Roswaal. Subaru morre repetidamente para desvendar uma conspiração, enfrentar um culto e proteger Emilia, sofrendo traumas imensos a cada tentativa."
+            }
+        ]
+    },
+    {
+        "Nome": "Sailor Moon",
+        "descricao": "Usagi Tsukino, uma estudante desajeitada, descobre que é a reencarnação de uma guerreira mágica. Ela se junta a outras Sailor Guardians para defender a Terra de forças do mal e encontrar a lendária Princesa da Lua.",
+        "ano": 1992,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81214399", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "7.7",
+        "genero": ["Romance", "Ação", "Comédia", "Fantasia"],
+        "classificacao": "10",
+        "popularidade": 8.0,
+        "autor": "Naoko Takeuchi",
+        "personagens": [
+            {"nome": "Usagi Tsukino (Sailor Moon)", "descricao": "A protagonista chorona e adorável que se transforma na líder das Sailor Guardians."},
+            {"nome": "Ami Mizuno (Sailor Mercury)", "descricao": "Uma estudante genial que usa poderes de água e gelo."},
+            {"nome": "Rei Hino (Sailor Mars)", "descricao": "Uma sacerdotisa com poderes de fogo e premonições."},
+            {"nome": "Mamoru Chiba (Tuxedo Mask)", "descricao": "O misterioso aliado das Sailors e interesse amoroso de Usagi."}
+        ],
+        "arcos": [
+            {
+                "arco": "Dark Kingdom",
+                "resumo": "Usagi Tsukino descobre que é Sailor Moon, uma guerreira mágica. Com a ajuda da gata Luna, ela reúne as outras Sailor Guardians (Mercúrio, Marte e Júpiter) para lutar contra o Dark Kingdom, liderado pela Rainha Beryl, que busca roubar energia e encontrar o lendário Cristal de Prata."
+            }
+        ]
+    },
+    {
+        "Nome": "Sakamoto Days",
+        "descricao": "Taro Sakamoto era o maior assassino de todos os tempos, temido por vilões e admirado por seus pares. Mas um dia ele se apaixonou, casou, teve uma filha e abandonou a vida de crimes para abrir uma loja de conveniência. Agora, ele vive uma vida pacífica, mas seu passado constantemente volta para assombrá-lo, forçando-o a proteger sua família sem quebrar sua promessa de nunca mais matar.",
+        "ano": 2025,
+        "plataformas": [],
+        "imdb": "N/A",
+        "genero": ["Ação", "Comédia", "Drama"],
+        "classificacao": "14",
+        "popularidade": 7.4,
+        "autor": "Yuto Suzuki",
+        "personagens": [
+            {"nome": "Taro Sakamoto", "descricao": "O lendário assassino aposentado que agora está acima do peso, mas ainda possui habilidades sobre-humanas."},
+            {"nome": "Shin Asakura", "descricao": "Um ex-assassino com poderes de clarividência que trabalha na loja de Sakamoto."},
+            {"nome": "Lu Xiaotang", "descricao": "Uma jovem e impulsiva membro da máfia chinesa que se junta à equipe."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Assassino Aposentado",
+                "resumo": "Taro Sakamoto, o maior assassino de todos os tempos, se aposenta para viver uma vida pacífica com sua família. No entanto, seu passado volta para assombrá-lo, e antigos rivais e organizações de assassinos o forçam a lutar para proteger sua nova vida, tudo isso sem quebrar sua promessa de nunca mais matar."
+            }
+        ]
+    },
+    {
+        "Nome": "Shangri-La Frontier",
+        "descricao": "Rakuro Hizutome, um estudante especialista em 'jogos lixo', decide experimentar o VRMMORPG mais popular do momento, Shangri-La Frontier. Usando suas habilidades não convencionais, ele rapidamente se envolve em cenários únicos e segredos do jogo.",
+        "ano": 2023,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GZJH3D71W/shangri-la-frontier", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.0",
+        "genero": ["Ação", "Aventura", "Fantasia", "Comédia"],
+        "classificacao": "12",
+        "popularidade": 8.3,
+        "autor": "Katarina",
+        "personagens": [
+            {"nome": "Sunraku (Rakuro Hizutome)", "descricao": "O protagonista que adora explorar as mecânicas de jogos e encontrar exploits, aplicando sua experiência em um jogo de alta qualidade."},
+            {"nome": "Emul", "descricao": "Um coelho NPC único que se torna o guia e companheiro de Sunraku em sua jornada."},
+            {"nome": "Psyger-0 (Rei Saiga)", "descricao": "Uma jogadora profissional que admira Sunraku e tenta encontrá-lo dentro do jogo."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Caçador de Jogos Lixo",
+                "resumo": "Rakuro Hizutome, um especialista em 'jogos lixo', decide jogar o popular VRMMORPG Shangri-La Frontier. Usando suas habilidades não convencionais, ele pula o tutorial e derrota um monstro único, o que o amaldiçoa e o coloca em uma missão de cenário secreta, atraindo a atenção de jogadores profissionais e dos mistérios do jogo."
+            }
+        ]
+    },
+    {
+        "Nome": "Solo Leveling",
+        "descricao": "Em um mundo onde caçadores com poderes mágicos lutam contra monstros mortais para proteger a humanidade, Sung Jinwoo, um caçador notoriamente fraco, se vê em uma luta pela sobrevivência. Após uma experiência de quase morte, ele é escolhido por um programa misterioso chamado 'Sistema', que lhe dá a habilidade única de crescer em força sem limites. Ele começa sua jornada para se tornar o caçador mais forte do mundo.",
+        "ano": 2024,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GDKHZEP8W/solo-leveling", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.3",
+        "genero": ["Ação", "Aventura", "Fantasia"],
+        "classificacao": "12",
+        "popularidade": 9.2,
+        "autor": "Chugong",
+        "personagens": [
+            {"nome": "Sung Jinwoo", "descricao": "O protagonista que evolui do 'Caçador Mais Fraco do Mundo' para um monarca com poder absoluto."},
+            {"nome": "Cha Hae-In", "descricao": "Uma caçadora de Rank-S e uma das poucas que consegue sentir a verdadeira força de Jinwoo."},
+            {"nome": "Yoo Jinho", "descricao": "Um caçador de Rank-D de família rica que se torna o leal braço direito de Jinwoo."}
+        ],
+        "arcos": [
+            {
+                "arco": "O Despertar",
+                "resumo": "Sung Jinwoo, o 'Caçador Mais Fraco do Mundo', sobrevive a uma dungeon mortal e é escolhido por um programa misterioso chamado 'Sistema', que lhe permite subir de nível sem limites. Ele começa sua jornada solo, enfrentando dungeons e monstros para se tornar o caçador mais forte do mundo."
+            }
+        ]
+    },
+    {
+        "Nome": "Soul Eater",
+        "descricao": "Na Academia da Morte para Armas e Mestres (DWMA), estudantes treinam para se tornarem caçadores de almas do mal. A história segue três equipes, cada uma com um mestre de armas e uma arma humanoide, em sua missão para coletar 99 almas de 'Kishin' e uma alma de bruxa para transformar suas armas em 'Death Scythes'.",
+        "ano": 2008,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G6EXV1J0Y/soul-eater", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "7.9",
+        "genero": ["Ação", "Aventura", "Comédia", "Fantasia"],
+        "classificacao": "12",
+        "popularidade": 8.4,
+        "autor": "Atsushi Ohkubo",
+        "personagens": [
+            {"nome": "Maka Albarn", "descricao": "Uma mestre de foices estudiosa e determinada, parceira de Soul Eater."},
+            {"nome": "Soul Eater Evans", "descricao": "A arma de Maka, uma foice que pode assumir forma humana, com uma atitude 'cool' e descontraída."},
+            {"nome": "Black Star", "descricao": "Um mestre ninja barulhento e egocêntrico que busca superar os deuses."},
+            {"nome": "Death the Kid", "descricao": "Filho do Shinigami e mestre de duas pistolas, obcecado por simetria perfeita."}
+        ],
+        "arcos": [
+            {
+                "arco": "Ressurreição do Kishin",
+                "resumo": "Os estudantes da DWMA, liderados por Maka, Black Star e Death the Kid, coletam almas para fortalecer suas armas. A rotina é quebrada quando a bruxa Medusa se infiltra na academia para reviver o Kishin Asura, uma entidade de loucura que ameaça mergulhar o mundo no caos, forçando os alunos a uma batalha desesperada."
+            }
+        ]
+    },
+    {
+        "Nome": "Spy x Family",
+        "descricao": "Para cumprir uma missão crítica, o espião mestre 'Twilight' precisa criar uma família falsa. Ele adota uma órfã telepata como filha e se casa com uma assassina profissional, sem que nenhum deles saiba a verdadeira identidade do outro. Juntos, eles tentam manter as aparências enquanto navegam pelos desafios da vida familiar e do mundo da espionagem.",
+        "ano": 2022,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G4PH0WXVJ/spy-x-family", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            },
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81511410", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.4",
+        "genero": ["Comédia", "Ação"],
+        "classificacao": "12",
+        "popularidade": 9.3,
+        "autor": "Tatsuya Endo",
+        "personagens": [
+            {"nome": "Loid Forger (Twilight)", "descricao": "O espião gênio que precisa interpretar o papel de um pai de família perfeito para sua missão."},
+            {"nome": "Anya Forger", "descricao": "A filha adotiva, uma garotinha adorável que consegue ler mentes e é a única que sabe o segredo de todos."},
+            {"nome": "Yor Forger (Thorn Princess)", "descricao": "A esposa, uma funcionária pública durante o dia e uma assassina letal à noite."}
+        ],
+        "arcos": [
+            {
+                "arco": "Operação Strix",
+                "resumo": "O espião 'Twilight' assume a identidade de Loid Forger e cria uma família falsa para se aproximar de um alvo político. Ele adota Anya, uma telepata, e se casa com Yor, uma assassina, sem que nenhum saiba o segredo do outro. Juntos, eles tentam manter as aparências enquanto Loid tenta fazer Anya entrar em uma escola de elite."
+            }
+        ]
+    },
+    {
+        "Nome": "Steins;Gate",
+        "descricao": "Rintaro Okabe, um autoproclamado 'cientista louco', e seus amigos descobrem acidentalmente um método de enviar mensagens para o passado usando um micro-ondas. Suas experiências com o tempo criam consequências perigosas e inesperadas.",
+        "ano": 2011,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GYW4F4906/steinsgate", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "9.1",
+        "genero": ["Ficção Científica", "Drama", "Romance"],
+        "classificacao": "14",
+        "popularidade": 9.7,
+        "autor": "Chiyomaru Shikura",
+        "personagens": [
+            {"nome": "Rintaro Okabe", "descricao": "O excêntrico fundador do 'Laboratório de Dispositivos do Futuro' que se vê preso em uma conspiração temporal."},
+            {"nome": "Kurisu Makise", "descricao": "Uma jovem e genial pesquisadora de neurociência que se torna a principal colaboradora de Okabe."},
+            {"nome": "Mayuri Shiina", "descricao": "Amiga de infância de Okabe, cuja segurança se torna o catalisador para a luta dele contra o destino."},
+            {"nome": "Itaru 'Daru' Hashida", "descricao": "Um hacker experiente e membro do laboratório, responsável pela parte técnica dos experimentos."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Invenção da Máquina do Tempo",
+                "resumo": "O cientista louco Rintaro Okabe e seus amigos descobrem acidentalmente como enviar mensagens para o passado. Suas experiências alteram a linha do tempo, atraindo a atenção de uma organização secreta chamada SERN. Okabe deve usar sua invenção para desfazer as mudanças e salvar a vida de sua amiga Mayuri, mesmo que isso signifique sacrificar outra pessoa."
+            }
+        ]
+    },
+    {
+        "Nome": "The Eminence in Shadow",
+        "descricao": "Cid Kagenou não quer ser um herói ou um vilão, mas sim uma 'Eminência nas Sombras', o mestre manipulador que puxa as cordas por trás dos panos. Reencarnado em um mundo de fantasia, ele cria uma organização fictícia, o 'Shadow Garden', para lutar contra um culto do mal que ele inventou. A reviravolta? O culto é real, e todos, exceto ele, sabem a verdade. [4, 12, 16]",
+        "ano": 2022,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81642096", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.1",
+        "genero": ["Ação", "Comédia", "Fantasia"],
+        "classificacao": "14",
+        "popularidade": 8.7,
+        "autor": "Daisuke Aizawa",
+        "personagens": [
+            {"nome": "Cid Kagenou (Shadow)", "descricao": "O protagonista que vive sua fantasia de ser um gênio das sombras, sem perceber que suas invenções são a mais pura realidade. [35]"},
+            {"nome": "Alpha", "descricao": "A primeira elfa recrutada por Cid e a segunda no comando do Shadow Garden, que leva as 'mentiras' de Cid como verdades absolutas."},
+            {"nome": "Alexia Midgar", "descricao": "Uma princesa que se envolve com Cid, inicialmente como parte de um plano, mas acaba sendo arrastada para as batalhas secretas."},
+            {"nome": "Beta", "descricao": "Uma elfa e membro do Shadow Garden, responsável por registrar as 'crônicas' das façanhas de Shadow, que ela acredita serem pura sabedoria."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Ascensão do Shadow Garden",
+                "resumo": "Cid Kagenou, reencarnado em um mundo de fantasia, cria a organização 'Shadow Garden' para lutar contra um culto do mal que ele inventou. Para sua surpresa, o culto é real. Ele recruta seguidoras poderosas e desmantela as operações do Culto de Diablos, tudo enquanto acredita que está apenas encenando sua fantasia de ser uma 'eminência nas sombras'."
+            },
+            {
+                "arco": "Cidade Sem Lei e a Rainha de Sangue",
+                "resumo": "As aventuras de Cid o levam à Cidade Sem Lei, um lugar dominado por três monarcas do submundo. Lá, ele se envolve em uma caça a uma rainha vampira ancestral para continuar sua performance como a eminência nas sombras, enquanto o Shadow Garden investiga a conexão do evento com o Culto de Diablos."
+            }
+        ]
+    },
+    {
+        "Nome": "The Melancholy of Haruhi Suzumiya",
+        "descricao": "Kyon é um estudante cínico que se vê arrastado para as loucuras de sua colega de classe, Haruhi Suzumiya. Haruhi, entediada com o mundo normal, cria um clube escolar para encontrar alienígenas, viajantes do tempo e paranormais. Sem que ela saiba, os membros que ela recruta são exatamente o que ela procura.",
+        "ano": 2006,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GYDE2K95Y/the-melancholy-of-haruhi-suzumiya", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "7.8",
+        "genero": ["Comédia", "Mistério", "Ficção Científica"],
+        "classificacao": "L",
+        "popularidade": 8.1,
+        "autor": "Nagaru Tanigawa",
+        "personagens": [
+            {"nome": "Kyon", "descricao": "O narrador sarcástico e a única pessoa 'normal' do clube, que tenta manter Haruhi sob controle."},
+            {"nome": "Haruhi Suzumiya", "descricao": "Uma garota excêntrica com poderes inconscientes para alterar a realidade, buscando constantemente o extraordinário."},
+            {"nome": "Yuki Nagato", "descricao": "A 'alienígena', uma interface humanoide silenciosa e observadora enviada para monitorar Haruhi."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Melancolia de Haruhi Suzumiya",
+                "resumo": "Kyon é arrastado por sua colega Haruhi Suzumiya para criar a 'Brigada SOS', um clube para encontrar alienígenas, viajantes do tempo e paranormais. Sem que Haruhi saiba, os membros que ela recruta são exatamente o que ela procura, e Kyon precisa lidar com as consequências das ações de Haruhi, que pode alterar a realidade inconscientemente."
+            }
+        ]
+    },
+    {
+        "Nome": "To Your Eternity",
+        "descricao": "Uma entidade imortal e sem forma é enviada à Terra. Ela pode assumir a forma de qualquer coisa que a estimule. Começando como uma orbe, depois uma pedra e um lobo, ela eventualmente assume a forma de um garoto e começa sua jornada para aprender sobre a humanidade, a vida e a morte.",
+        "ano": 2021,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G3KHEV021/to-your-eternity", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.6",
+        "genero": ["Aventura", "Drama", "Fantasia"],
+        "classificacao": "14",
+        "popularidade": 8.9,
+        "autor": "Yoshitoki Ōima",
+        "personagens": [
+            {"nome": "Fushi", "descricao": "A entidade imortal que aprende e evolui através de suas interações e perdas, buscando um propósito."},
+            {"nome": "O Observador", "descricao": "A entidade misteriosa que criou Fushi e narra sua jornada, observando seu desenvolvimento sem intervir diretamente."},
+            {"nome": "March", "descricao": "Uma jovem garota que sonha em ser mãe e se torna a primeira verdadeira amiga de Fushi, ensinando-o sobre a alegria de viver."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Jornada de Fushi",
+                "resumo": "Uma entidade imortal chamada Fushi é enviada à Terra. Começando como uma orbe, ela assume a forma de seres que a estimulam, como um lobo e um garoto. Fushi viaja por diferentes regiões, encontrando pessoas que o moldam e o ensinam a ser humano, enquanto é perseguido por seres misteriosos chamados 'Nokkers' que tentam roubar suas memórias."
+            }
+        ]
+    },
+    {
+        "Nome": "Vinland Saga",
+        "descricao": "A história segue Thorfinn, um jovem islandês que busca vingança contra Askeladd, o homem que matou seu pai. A jornada o leva a se envolver nas guerras entre vikings e ingleses, explorando temas de vingança, guerra e o verdadeiro significado de ser um guerreiro.",
+        "ano": 2019,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/81124983", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            },
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GEXH3WKK0/vinland-saga", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.8",
+        "genero": ["Ação", "Aventura", "Drama"],
+        "classificacao": "16",
+        "popularidade": 9.6,
+        "autor": "Makoto Yukimura",
+        "personagens": [
+            {"nome": "Thorfinn", "descricao": "O protagonista que vive por vingança, mas eventualmente busca um propósito maior e uma terra sem guerras."},
+            {"nome": "Askeladd", "descricao": "O líder mercenário carismático e astuto que se torna uma figura complexa na vida de Thorfinn."},
+            {"nome": "Canute", "descricao": "O príncipe dinamarquês que passa por uma transformação profunda de um jovem tímido para um rei implacável."},
+            {"nome": "Thors", "descricao": "O pai de Thorfinn, um lendário guerreiro que abandonou a guerra em busca de uma vida pacífica."}
+        ],
+        "arcos": [
+            {
+                "arco": "Guerra e Vingança",
+                "resumo": "Após testemunhar o assassinato de seu pai pelo mercenário Askeladd, o jovem Thorfinn se junta ao bando de seu inimigo para ter a chance de se vingar em um duelo. O arco foca em sua jornada de crescimento como guerreiro em meio à invasão viking da Inglaterra, culminando em eventos que mudam sua vida para sempre."
+            }
+        ]
+    },
+    {
+        "Nome": "Violet Evergarden",
+        "descricao": "A história segue Violet Evergarden, uma ex-soldado que, após a guerra, começa a trabalhar como 'Autômata de Automemórias', escrevendo cartas para pessoas que não conseguem expressar seus sentimentos. Em sua jornada, Violet busca entender o significado das últimas palavras de seu major: 'Eu te amo'.",
+        "ano": 2018,
+        "plataformas": [
+            {
+                "nome": "Netflix", "url": "https://www.netflix.com/title/80182123", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/150px-Netflix_2015_logo.svg.png"
+            }
+        ],
+        "imdb": "8.4",
+        "genero": ["Drama", "Fantasia"],
+        "classificacao": "10",
+        "popularidade": 8.8,
+        "autor": "Kana Akatsuki",
+        "personagens": [
+            {"nome": "Violet Evergarden", "descricao": "A protagonista que busca compreender as emoções humanas através de seu trabalho como escritora de cartas."},
+            {"nome": "Gilbert Bougainvillea", "descricao": "O major que cuidou de Violet e cujas palavras finais a impulsionam em sua jornada."},
+            {"nome": "Claudia Hodgins", "descricao": "Ex-comandante e amigo de Gilbert, que funda a Companhia Postal CH e se torna o guardião de Violet."}
+        ],
+        "arcos": [
+            {
+                "arco": "A Autômata de Automemórias",
+                "resumo": "Após a guerra, a ex-soldado Violet Evergarden começa a trabalhar como 'Autômata de Automemórias', escrevendo cartas para pessoas que não conseguem se expressar. Em sua jornada para entender as últimas palavras de seu major, 'Eu te amo', Violet viaja para diferentes lugares, ajudando clientes a se conectarem e, no processo, aprendendo sobre as emoções humanas."
+            }
+        ]
+    },
+    {
+        "Nome": "You Lie in April",
+        "descricao": "Kousei Arima, um prodígio do piano, para de tocar após a morte de sua mãe. Sua vida monocromática muda quando ele conhece Kaori Miyazono, uma violinista de espírito livre que o ajuda a redescobrir a música e o amor.",
+        "ano": 2014,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/GY191Q30R/your-lie-in-april", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.5",
+        "genero": ["Drama", "Romance"],
+        "classificacao": "10",
+        "popularidade": 8.9,
+        "autor": "Naoshi Arakawa",
+        "personagens": [
+            {"nome": "Kousei Arima", "descricao": "O pianista traumatizado que vê o mundo em preto e branco até reencontrar a cor através da música."},
+            {"nome": "Kaori Miyazono", "descricao": "A violinista vibrante e imprevisível que insiste em ter Kousei como seu acompanhante."},
+            {"nome": "Tsubaki Sawabe", "descricao": "Amiga de infância de Kousei, que nutre sentimentos por ele e o apoia em sua jornada."}
+        ],
+        "arcos": [
+            {
+                "arco": "Monotonia e Cor",
+                "resumo": "Kousei Arima, um prodígio do piano, perde a capacidade de ouvir sua própria música após a morte de sua mãe. Sua vida monocromática muda quando ele conhece Kaori Miyazono, uma violinista de espírito livre que o força a voltar ao mundo da música clássica. Juntos, eles enfrentam competições, traumas e um segredo que mudará suas vidas."
+            }
+        ]
+    },
+    {
+        "Nome": "Yu Yu Hakusho",
+        "descricao": "Yusuke Urameshi, um delinquente juvenil, morre ao salvar uma criança. O Mundo Espiritual lhe dá uma segunda chance como Detetive Espiritual, encarregado de investigar casos sobrenaturais no mundo humano.",
+        "ano": 1992,
+        "plataformas": [
+            {
+                "nome": "Crunchyroll", "url": "https://www.crunchyroll.com/pt-br/series/G63VGG106/yu-yu-hakusho", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Crunchyroll_Logo.svg/200px-Crunchyroll_Logo.svg.png"
+            }
+        ],
+        "imdb": "8.5",
+        "genero": ["Ação", "Aventura", "Comédia"],
+        "classificacao": "12",
+        "popularidade": 9.2,
+        "autor": "Yoshihiro Togashi",
+        "personagens": [
+            {"nome": "Yusuke Urameshi", "descricao": "O protagonista que evolui de um delinquente para um poderoso protetor do mundo humano."},
+            {"nome": "Kazuma Kuwabara", "descricao": "Rival e amigo de Yusuke, um humano com alta sensibilidade espiritual e uma espada de energia."},
+            {"nome": "Kurama", "descricao": "Um demônio-raposa reencarnado em um corpo humano, conhecido por sua inteligência e controle sobre as plantas."},
+            {"nome": "Hiei", "descricao": "Um demônio de fogo com um terceiro olho (Jagan), inicialmente um vilão, mas que se torna um dos principais aliados de Yusuke."}
+        ],
+        "arcos": [
+            {
+                "arco": "Torneio das Trevas",
+                "resumo": "Yusuke Urameshi e seu time (Kuwabara, Kurama e Hiei) são forçados a participar de um torneio mortal de artes marciais no mundo dos demônios. Organizado por humanos corruptos, o torneio os coloca contra equipes de demônios poderosos, onde cada luta pode ser a última."
+            }
+        ]
+    }
+]

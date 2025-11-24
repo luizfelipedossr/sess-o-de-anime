@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sessão de anime</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="" class="titulo-link">
+            <h1>Sessão de anime</h1>
+        </a>
+        <div class="header-controls">
+            <input type="text" id="input-busca" placeholder="Pesquise o nome do anime">
+            <button id="botao-busca" class="botao-cabecalho">Buscar</button>
+            <button id="botao-voltar" class="botao-cabecalho escondido">Voltar</button>
+            <select id="menu-generos" class="menu-suspenso"><option value="" disabled selected>Filtrar por Gênero</option></select>
+        </div>
+    </header>
+
+    <main>
+        <section class="card-container">
+           <!--<article class="card">
+                <h2>JavaScript</h2>
+                <p>1995</p>
+                <p>JavaScript é uma linguagem de programação.</p>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript">saiba mais</a>
+            </article>
+           <article class="card">
+                <h2>Python</h2>
+                <p>1991</p>
+                <p>Python é uma linguagem de programação.</p>
+                <a href="https://docs.python.org/pt-br/3.14/">saiba mais</a>
+            </article>-->
+        </section>
+    </main>
+
+    <!-- Estrutura do Modal (Janela de Detalhes) -->
+    <div id="modal-detalhes" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-nome">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modal-imagem" src="" alt="Capa do anime">
+            <h2 id="modal-nome"></h2>
+            <p id="modal-descricao"></p>
+            <p id="modal-ano"></p>
+            <p id="modal-imdb"></p>
+            <div id="modal-classificacao"></div>
+            <p id="modal-autor"></p>
+            <!-- Contêiner para os gêneros -->
+            <div id="modal-generos-container"></div>
+            <!-- Contêiner para o acordeão de temporadas -->
+            <div id="modal-personagens-container"></div>
+            <!-- Contêiner para o acordeão de temporadas -->
+            <div id="modal-temporadas-container"></div>
+            <div id="container-links-plataformas">
+                <h3>Onde assistir:</h3>
+                <div id="modal-links-plataformas"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé da página, seguindo as boas práticas de estrutura semântica. -->
+    <footer class="footer">
+        <p class="footer-location">Brasil</p>
+        <ul class="footer-links">
+            <li><span>© 2025 Sessão de Anime</span></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

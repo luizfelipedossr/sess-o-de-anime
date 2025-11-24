@@ -1,0 +1,574 @@
+/* 
+Este é o arquivo de folha de estilos (CSS) para a página da Base de Conhecimento de Animes.
+Ele define a aparência, o layout, as cores, as fontes e as animações de todos os elementos da página.
+*/
+
+/* Importa a fonte 'Poppins' do Google Fonts para ser usada em todo o site. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Seletor universal (*) que aplica regras a TODOS os elementos da página. */
+* {
+    box-sizing: border-box; /* Faz com que o padding e a borda sejam incluídos na largura e altura totais do elemento, facilitando o layout. */
+}
+
+/* 
+O seletor :root é usado para declarar variáveis CSS globais. 
+Isso permite reutilizar valores (como cores) em todo o site e facilita a alteração do tema.
+*/
+:root {
+    --primary-color: #60A5FA;       /* Cor principal para destaques, links e botões (azul vibrante). */
+    --secondary-color: #e8eaed;     /* Cor do texto principal e elementos secundários (cinza claro). */
+    --tertiary-color: #6B7280;      /* Cor para bordas, placeholders e textos de menor importância (cinza médio). */
+    --bg-color: #111827;            /* Cor de fundo principal do site (azul-acinzentado escuro). */
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do body */
+    background: var(--bg-color); /* Define a cor de fundo usando uma variável */
+    color: var(--secondary-color); /* Define a cor do texto padrão usando uma variável */
+    font-family: "Poppins", sans-serif; /* Define a família da fonte */
+}
+
+/* --- Estilos do Cabeçalho (Header) --- */
+/* O cabeçalho contém o título, a barra de busca e os botões de filtro. */
+header {
+    padding: 2rem 1rem; /* Espaçamento interno (2rem em cima/baixo, 1rem nos lados) */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-around; /* Distribui os itens com espaço ao redor */
+    position: sticky; /* Mantém o cabeçalho fixo no topo ao rolar a página */
+    top: 0; /* Posição do topo quando sticky */
+    background: var(--bg-color); /* Cor de fundo do cabeçalho */
+    z-index: 10; /* Define a ordem de empilhamento para ficar sobre outros elementos */
+    border-bottom: 1px solid var(--bg-color); /* Adiciona uma borda inferior */
+    gap: 1rem; /* Espaçamento entre os elementos flex */
+}
+
+/* Estilo para o título principal (H1) do site. */
+header h1 {
+    font-size: 1.8rem; /* Tamanho da fonte */
+    margin: 0; /* Remove a margem padrão */
+    font-weight: 600; /* Peso da fonte (semi-bold) */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    /* Adiciona um gradiente sutil para um visual moderno */
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text; /* Garante compatibilidade com navegadores WebKit */
+    background-clip: text;         /* Versão padrão da propriedade */
+    color: transparent;            /* Torna a cor do texto transparente para navegadores que usam a propriedade padrão */
+}
+
+/* Estilo para o link que envolve o título principal, para que não pareça um link comum. */
+.titulo-link {
+    text-decoration: none; /* Remove o sublinhado do link. */
+    color: inherit; /* Faz com que a cor seja herdada, permitindo que o gradiente do H1 funcione. */
+}
+
+/* Estilo para o campo de busca (input). */
+.header-controls input {
+    padding: 0.375rem 0.75rem; /* Espaçamento interno */
+    border-radius: 1rem; /* Arredonda as bordas */
+    border: 1px solid var(--tertiary-color); /* Define a borda */
+    background: var(--bg-color); /* Cor de fundo */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-size: 1.2rem; /* Tamanho da fonte ajustado */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades */
+    width: 30rem; /* Largura do input */
+    color: var(--secondary-color); /* Cor do texto digitado */
+    margin-right: .5rem; /* Margem à direita */
+}
+
+/* Estilo para o texto de exemplo (placeholder) dentro do campo de busca. */
+.header-controls input::placeholder {
+    font-size: 1rem; /* Tamanho da fonte do placeholder */
+    font-weight: 300; /* Peso da fonte do placeholder */
+    color: var(--tertiary-color); /* Cor do texto do placeholder */
+}
+
+/* Estilo que se aplica quando o campo de busca está em foco (selecionado). */
+.header-controls input:focus {
+    outline: none; /* Remove a borda de foco padrão */
+    border-color: var(--bg-color); /* Muda a cor da borda ao focar */
+    box-shadow: 0 0 0 2px var(--primary-color); /* Adiciona uma sombra de caixa para indicar foco */
+}
+
+/* Estilo unificado para os botões no cabeçalho (Busca, Voltar, etc.). */
+.botao-cabecalho {
+    padding: 1rem 2rem; /* Espaçamento interno */
+    border-radius: 1rem; /* Arredonda as bordas */
+    border: none; /* Remove a borda padrão */
+    cursor: pointer; /* Muda o cursor para uma mão ao passar por cima */
+    font-family: inherit; /* Herda a família da fonte */
+    font-weight: 500; /* Peso da fonte */
+    font-size: 1rem; /* Tamanho da fonte */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Transição suave para cor de fundo e cor do texto */
+    background-color: var(--bg-color); /* Cor de fundo */
+    color: var(--secondary-color); /* Cor do texto */
+    border: 1px solid var(--bg-color); /* Adiciona uma borda */
+    margin-left: 10px;
+}
+
+/* Efeito visual quando o mouse passa por cima do botão. */
+.botao-cabecalho:hover {
+    background-color: var(--primary-color); /* Muda a cor de fundo ao passar o mouse */
+    color: var(--bg-color); /* Muda a cor do texto ao passar o mouse */
+    box-shadow: 0 0 0 2px var(--primary-color); /* Adiciona uma sombra de caixa */
+}
+
+/* Efeito visual quando o botão é clicado. */
+.botao-cabecalho:active {
+    transform: scale(0.98); /* Efeito de clique (diminui o tamanho) */
+}
+
+/* Classe para esconder o botão */
+.escondido {
+    display: none;
+}
+
+/* Estilo para o menu suspenso (dropdown) de gêneros. */
+.menu-suspenso {
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--tertiary-color);
+    background: var(--bg-color);
+    color: var(--secondary-color);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: all 0.2s ease;
+}
+
+/* Efeito visual ao passar o mouse sobre o menu suspenso. */
+.menu-suspenso:hover {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 0 2px var(--primary-color);
+}
+
+.menu-suspenso option {
+    background-color: #333;
+    color: #fff;
+    font-weight: 500;
+}
+
+/* --- Estilos do Conteúdo Principal (Main) --- */
+/* A tag <main> contém a grade de cards dos animes. */
+main {
+    max-width: 1200px; /* Largura máxima do conteúdo principal */
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
+    padding: 20px; /* Espaçamento interno */
+}
+
+/* Container que organiza os cards em uma grade. */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); /* Cria um grid responsivo com cards menores */
+    gap: 1.2rem; /* Diminui o espaço entre os cards */
+}
+
+/* 
+Define uma animação chamada 'fadeInUp'.
+Ela faz os elementos aparecerem suavemente de baixo para cima.
+*/
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilo para a mensagem de "Nenhum resultado encontrado" */
+.nenhum-resultado {
+    text-align: center;
+    font-size: 1.5rem;
+    color: var(--tertiary-color);
+    margin-top: 5rem;
+}
+
+/* Estilo base para cada card de anime. */
+.card {
+    background-color: #1f2937; /* Cor de fundo do card (cinza escuro) */
+    border-radius: 8px;
+    overflow: hidden; /* Garante que a imagem não ultrapasse as bordas arredondadas */
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: 1px solid #374151; /* Borda sutil */
+
+    /* Aplica a animação */
+    animation: fadeInUp 0.4s ease forwards;
+    opacity: 0; /* Começa invisível para a animação funcionar */
+    /* O delay da animação foi removido do JS para simplificar, mas pode ser adicionado de volta se desejado */
+}
+
+/* Estilo para a imagem dentro do card. */
+.card img {
+    width: 100%; /* Faz a imagem ocupar toda a largura do card */
+    height: auto; /* A altura se ajusta para manter a proporção */
+    object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+    aspect-ratio: 2 / 3; /* Proporção de poster (2 de largura para 3 de altura) */
+}
+
+/* Estilo especial para o card que não tem imagem (placeholder). */
+.card-placeholder {
+    height: 270px; /* Altura reduzida para um visual mais compacto */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: linear-gradient(135deg, #1c2333, #2a3245); /* Gradiente de cores */
+    text-align: center;
+    flex-direction: column; /* Garante que o conteúdo fique centralizado verticalmente */
+    box-shadow: inset 0 0 80px rgba(0,0,0,0.3); /* Sombra interna para dar profundidade */
+}
+
+/* Efeito visual ao passar o mouse sobre o card. */
+.card:hover {
+    transform: translateY(-5px); /* Efeito de levantar o card */
+    box-shadow: 0 8px 25px rgba(96, 165, 250, 0.2); /* Sombra com a nova cor primária */
+}
+
+/* Estilo para o título (nome do anime) dentro do card. */
+.card h2 {
+    margin: 0; /* Remove todas as margens */
+    font-weight: 600; /* Peso da fonte */
+    font-size: 1.1rem; /* Tamanho da fonte reduzido */
+    border-bottom: none; /* Sem borda inferior */
+    padding: 0.8rem; /* Adiciona um espaçamento interno para o texto não colar nas bordas */
+    margin-bottom: 0.25rem; /* Margem inferior */
+    color: var(--primary-color); /* Cor do texto */
+}
+
+/* --- Estilos do Modal (Janela de Detalhes) --- */
+/* O modal é a janela que abre ao clicar em um card, mostrando mais informações. */
+
+/* Estilo para o fundo escurecido do modal. */
+.modal {
+    display: none; /* Escondido por padrão */
+    position: fixed; /* Fica fixo na tela */
+    z-index: 100; /* Fica na frente de tudo */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Permite rolagem se o conteúdo for grande */
+    background-color: rgba(0, 0, 0, 0.8); /* Fundo preto semi-transparente */
+    align-items: center;
+    justify-content: center;
+}
+
+/* Estilo para a caixa de conteúdo do modal. */
+.modal-content {
+    background-color: #1f2937; /* Cor de fundo do modal */
+    margin: auto;
+    padding: 2rem;
+    border: 1px solid #374151; /* Borda do modal */
+    width: 90%;
+    max-width: 600px;
+    border-radius: 10px;
+    position: relative;
+    animation: fadeInUp 0.4s ease; /* Animação ao abrir */
+}
+
+/* Estilo para o botão de fechar (o 'X') do modal. */
+.modal-close {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 28px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+/* Efeito ao passar o mouse sobre o botão de fechar. */
+.modal-close:hover,
+.modal-close:focus {
+    color: var(--primary-color);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Estilo para a imagem do anime dentro do modal. */
+#modal-imagem {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+/* Estilo para o nome do anime dentro do modal. */
+#modal-nome {
+    color: var(--primary-color);
+    font-size: 2rem;
+}
+
+/* --- Estilos da Seção de Detalhes no Modal --- */
+/* Estilo para a seção de Classificação Indicativa. */
+#modal-classificacao {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+/* Título "Classificação:". */
+#modal-classificacao h3 {
+    margin: 0; /* Remove margens do título */
+    font-weight: 500;
+}
+
+/* Imagem da classificação (L, 10, 12, etc.). */
+.imagem-classificacao {
+    height: 40px;
+    width: 40px;
+    border-radius: 8px; /* Adiciona bordas arredondadas */
+}
+
+/* Estilo para a seção de Gêneros. */
+#modal-generos-container {
+    margin-top: 1rem;
+}
+
+.lista-generos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* Cada "tag" de gênero individual. */
+.genero-tag {
+    background-color: #374151; /* Cor da tag de gênero */
+    color: var(--secondary-color);
+    padding: 0.3rem 0.7rem;
+    border-radius: 1rem;
+    font-size: 0.8rem;
+}
+
+/* Estilo para a seção de Plataformas de Streaming. */
+#container-links-plataformas {
+    margin-top: 1.5rem;
+}
+
+/* Título "Onde Assistir:". */
+#container-links-plataformas h3 {
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+}
+
+#modal-links-plataformas {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Logo de cada plataforma (Netflix, Crunchyroll, etc.). */
+#modal-links-plataformas img {
+    height: 30px; /* Altura fixa para os logotipos */
+    transition: transform 0.2s ease;
+}
+
+/* Botão genérico de link (não usado atualmente, mas disponível). */
+#modal-link {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+/* Efeito de zoom ao passar o mouse no logo da plataforma. */
+#modal-links-plataformas a:hover img {
+    transform: scale(1.1); /* Efeito de zoom ao passar o mouse */
+}
+
+/* Estilo para a seção de Personagens. */
+#modal-personagens-container {
+    margin-top: 1.5rem;
+}
+
+.personagem {
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+    font-size: 0.9rem;
+}
+
+/* --- Estilos do Acordeão (para Personagens e Arcos) --- */
+/* O acordeão é um menu expansível. */
+#modal-temporadas-container {
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Estilo do botão que abre/fecha o conteúdo do acordeão. */
+.acordeao-botao {
+    background-color: #374151; /* Cor do botão do acordeão */
+    color: var(--secondary-color);
+    cursor: pointer;
+    padding: 1rem;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+    margin-top: 5px;
+    font-family: inherit;
+    font-weight: 500;
+}
+
+/* Cor do botão quando o mouse está sobre ele ou quando está ativo (aberto). */
+.acordeao-botao:hover, .acordeao-botao.active {
+    background-color: #4b5563; /* Cor do botão ao passar o mouse */
+}
+
+/* A pequena seta (▼) no lado direito do botão. */
+.acordeao-botao::after {
+    content: '\\25BC'; /* Seta para baixo */
+    font-size: 0.8rem;
+    color: var(--tertiary-color);
+    float: right;
+    transition: transform 0.3s ease;
+}
+
+/* Gira a seta para cima (▲) quando o acordeão está ativo. */
+.acordeao-botao.active::after {
+    transform: rotate(180deg); /* Gira a seta para cima */
+}
+
+/* O painel que contém o conteúdo escondido do acordeão. */
+.acordeao-painel {
+    padding: 0 1rem;
+    background-color: transparent;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    border-left: 2px solid #374151; /* Borda do painel do acordeão */
+    margin-left: 0.5rem;
+}
+
+/* --- Estilos do Rodapé (Footer) --- */
+/* O rodapé aparece no final da página. */
+.footer {    
+    position: relative; /* Garante que o rodapé flua normalmente com o conteúdo. */
+    margin-top: 2rem; /* Adiciona um espaço acima do rodapé. */
+    padding: 20px;
+    width: 100%; /* Largura total */
+    color: var(--tertiary-color); /* Cor do texto */
+    background-color: var(--bg-color); /* Cor de fundo */
+    padding: 15px 20px; /* Espaçamento interno */
+    border-top: 1px solid #3c4043; /* Borda superior */
+    font-size: 0.8rem; /* Tamanho da fonte */
+}
+
+/* Estilo para a localização no rodapé. */
+.footer-location {
+    color: #9aa0a6; /* Cor do texto */
+    margin-bottom: 10px; /* Margem inferior */
+}
+
+/* Estilo para a lista de links no rodapé. */
+.footer-links {
+    list-style: none; /* Remove os marcadores da lista */
+    display: flex; /* Habilita o layout flexbox */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    gap: 15px; /* Espaçamento entre os links */
+}
+
+/* Efeito ao passar o mouse sobre os links do rodapé. */
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+/* --- Estilos da Barra de Rolagem Customizada (para navegadores baseados em WebKit como Chrome, Edge, Safari) --- */
+/* Estilo geral da barra de rolagem. */
+::-webkit-scrollbar {
+    width: 12px; /* Largura da barra de rolagem */
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-color); /* Cor de fundo da trilha (a mesma do corpo) */
+}
+
+/* Estilo do "polegar" (a parte que você arrasta). */
+::-webkit-scrollbar-thumb {
+    background-color: var(--tertiary-color); /* Cor do "polegar" da barra */
+    border-radius: 10px; /* Bordas arredondadas */
+    border: 3px solid var(--bg-color); /* Cria um espaçamento ao redor do polegar */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--primary-color); /* Cor do polegar ao passar o mouse */
+}
+
+/* --- Media Queries (Estilos para Telas Responsivas) --- */
+/* 
+Media queries permitem aplicar estilos diferentes dependendo do tamanho da tela.
+Isso torna o site adaptável para celulares, tablets e desktops.
+*/
+@media (max-width: 768px) {
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-direction: column; /* Organiza os itens do cabeçalho em coluna */
+        padding: 1rem; /* Reduz o espaçamento interno */
+    }
+
+    header h1 { /* Estilos para o h1 no cabeçalho em telas menores */
+        text-align: center; /* Centraliza o texto */
+        margin-bottom: 1rem; /* Adiciona margem inferior */
+    }
+
+    .header-controls input { /* Estilos para o input em telas menores, usando um seletor mais específico */
+        width: 90vw; /* Largura baseada na largura da viewport */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte */
+    }
+
+    main { /* Estilos para o main em telas menores */
+        padding: 1rem; /* Adiciona espaçamento lateral */
+    }
+
+    .card:hover { /* Usa .card para consistência */
+        transform: none; /* Remove o efeito de escala em telas touch para melhor usabilidade */
+    }
+}
+
+/* Estilos para telas muito pequenas (celulares). */
+@media (max-width: 480px) {
+    header h1 { /* Estilos para o h1 em telas com largura máxima de 480px */
+        font-size: 1rem; /* Reduz ainda mais o tamanho da fonte */
+        max-width: 70%; /* Define uma largura máxima */
+        word-wrap: break-word; /* Permite a quebra de palavras longas */
+    }
+
+    .header-controls input, /* Estilos para o input e seu placeholder em telas muito pequenas */
+    .header-controls input::placeholder {
+        font-size: 1rem; /* Reduz o tamanho da fonte */
+    }
+
+    .card h2 { /* Usa .card para consistência */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte */
+    }
+    .header-controls { /* Estilos para a div do cabeçalho em telas muito pequenas */
+        display: flex; /* Habilita flexbox */
+        align-items: center; /* Alinha itens ao centro */
+        justify-content: center; /* Centraliza itens */
+        flex-direction: column; /* Organiza em coluna */
+        gap: 0.5rem; /* Espaçamento entre os itens */
+    }
+    .footer { /* Estilos para o rodapé em telas muito pequenas */
+        display: none; /* Oculta o rodapé */
+    }
+}
